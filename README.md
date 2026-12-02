@@ -14,12 +14,14 @@ python3 -m http.server 8000
 
 | Fichier | Rôle |
 |---|---|
-| `index.html`, `approche.html`, `services.html`, `solutions.html`, `ressources.html`, `contact.html` | Pages principales |
+| `index.html`, `approche.html`, `services.html`, `tarifs.html`, `solutions.html`, `ressources.html`, `contact.html` | Pages principales |
 | `article-*.html` | Articles du blog |
 | `mentions-legales.html` | Mentions légales et confidentialité |
 | `404.html` | Page d'erreur servie par GitHub Pages |
 | `css/style.css`, `js/main.js` | Styles et scripts communs |
-| `fonts/` | Police Inter auto-hébergée (licence SIL OFL) |
+| `fonts/` | Polices Inter et Inter Tight auto-hébergées (licence SIL OFL) |
+| `img/` | Visuels repris des supports de présentation |
+| `js/calculateur.js` | Calculateur de prix de la page Tarifs |
 | `CNAME` | Domaine personnalisé pour GitHub Pages |
 | `sitemap.xml`, `robots.txt`, `og-image.png` | Référencement et aperçu des liens |
 

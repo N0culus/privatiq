@@ -6,7 +6,7 @@
   <title>Ressources — Privatiq</title>
   <meta name="description" content="Articles, guides pratiques et mémoire de recherche de Privatiq sur la souveraineté numérique, le RGPD, le CLOUD Act et la migration vers l'open source." />
   <link rel="canonical" href="https://privatiq.fr/ressources.html" />
-  <meta name="theme-color" content="#0b0f14" />
+  <meta name="theme-color" content="#F2EDE4" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Privatiq" />
   <meta property="og:locale" content="fr_FR" />
@@ -16,6 +16,7 @@
   <meta property="og:image" content="https://privatiq.fr/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add('js');</script>
@@ -25,18 +26,16 @@
 
   <header class="navbar">
     <div class="nav-inner">
-      <a href="index.html" class="nav-logo" aria-label="Privatiq, retour à l'accueil">
-        <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        Privatiq
-      </a>
+      <a href="index.html" class="wordmark" aria-label="Privatiq, retour à l'accueil">Privatiq</a>
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="approche.html">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html" aria-current="page">Ressources</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Audit gratuit</a>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Demander un diagnostic</a>
       <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
         <span></span><span></span><span></span>
       </button>
@@ -44,10 +43,11 @@
     <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
         <a href="approche.html">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html" aria-current="page">Ressources</a>
         <a href="contact.html">Contact</a>
-        <a href="contact.html" class="btn btn-primary">Demander un audit gratuit</a>
+        <a href="contact.html" class="btn btn-primary">Demander un diagnostic</a>
     </nav>
   </header>
 
@@ -55,8 +55,8 @@
 
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">Comprendre pour agir</span>
-        <h1>Ressources</h1>
+        <span class="eyebrow">Ressources</span>
+        <h1>Comprendre <span class="hl ul">pour agir.</span></h1>
         <p>Articles, guides et travaux de recherche pour comprendre les enjeux de la souveraineté numérique et passer à l'action.</p>
       </div>
     </section>
@@ -71,7 +71,7 @@
         <div class="memoir reveal">
           <div class="memoir-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
           <div>
-            <span class="tag" style="margin-bottom:1rem">Travail de recherche</span>
+            <span class="tag fill">Travail de recherche</span>
             <h2>Dans quelle mesure les entreprises peuvent-elles reprendre le contrôle de leurs données ?</h2>
             <p>
               Ce mémoire analyse les dimensions juridiques, techniques et organisationnelles de la souveraineté numérique en entreprise :
@@ -95,7 +95,7 @@
     </section>
 
     <!-- ═══════════ ARTICLES ═══════════ -->
-    <section class="section section-alt">
+    <section class="section section-alt section-rule">
       <div class="container">
         <div class="section-header reveal">
           <span class="eyebrow">Blog</span>
@@ -138,15 +138,15 @@
 
         <div class="upcoming">
           <h3>Prochainement</h3>
-          <div class="upcoming-item reveal"><span class="tag orange">À paraître</span> Vaultwarden en entreprise : partager les mots de passe sans risque</div>
-          <div class="upcoming-item reveal"><span class="tag orange">À paraître</span> Mattermost ou Slack : garder les échanges d'équipe sur vos serveurs</div>
-          <div class="upcoming-item reveal"><span class="tag orange">À paraître</span> Sauvegardes : la règle 3-2-1 appliquée à une PME</div>
+          <div class="upcoming-item reveal"><span class="tag">À paraître</span> Vaultwarden en entreprise : partager les mots de passe sans risque</div>
+          <div class="upcoming-item reveal"><span class="tag">À paraître</span> Mattermost ou Slack : garder les échanges d'équipe sur vos serveurs</div>
+          <div class="upcoming-item reveal"><span class="tag">À paraître</span> Sauvegardes : la règle 3-2-1 appliquée à une PME</div>
         </div>
       </div>
     </section>
 
     <!-- ═══════════ RESSOURCES EXTERNES ═══════════ -->
-    <section class="section">
+    <section class="section section-rule">
       <div class="container">
         <div class="section-header reveal">
           <span class="eyebrow">Pour aller plus loin</span>
@@ -183,7 +183,7 @@
     </section>
 
     <!-- ═══════════ LETTRE ═══════════ -->
-    <section class="section section-alt">
+    <section class="section section-alt section-rule">
       <div class="container">
         <div class="newsletter reveal">
           <span class="eyebrow">Restez informé</span>
@@ -200,11 +200,9 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="nav-logo">
-            <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            Privatiq
-          </a>
-          <p>Nous aidons les entreprises à reprendre le contrôle de leurs données avec des solutions open source auto-hébergées en France.</p>
+          <a href="index.html" class="wordmark">Privatiq</a>
+          <p class="tagline">Vos données. Votre <span class="hl">maîtrise.</span></p>
+          <p>Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.</p>
           <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
         </div>
         <div class="footer-col">
@@ -220,17 +218,18 @@
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html#audit">Audit &amp; conseil</a></li>
-            <li><a href="services.html#migration">Migration &amp; déploiement</a></li>
-            <li><a href="services.html#formation">Formation</a></li>
-            <li><a href="services.html#support">Support &amp; maintenance</a></li>
+            <li><a href="services.html#diagnostic">Diagnostic</a></li>
+            <li><a href="services.html#migration">Migration</a></li>
+            <li><a href="services.html#hebergement">Hébergement</a></li>
+            <li><a href="services.html#suivi">Maintenance &amp; suivi</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; calculateur</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
           <ul>
             <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
-            <li><a href="contact.html?sujet=audit">Demander un audit</a></li>
+            <li><a href="contact.html?sujet=diagnostic">Demander un diagnostic</a></li>
             <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
             <li><a href="contact.html#faq">Questions fréquentes</a></li>
           </ul>

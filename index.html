@@ -3,24 +3,25 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privatiq — Reprenez le contrôle de vos données</title>
-  <meta name="description" content="Privatiq accompagne les PME vers des outils open source auto-hébergés en France : messagerie, fichiers, mots de passe, visio. Audit, migration, formation et support." />
+  <title>Privatiq — Vos données. Votre maîtrise.</title>
+  <meta name="description" content="Privatiq rend aux TPE et PME la maîtrise de leurs données : diagnostic, migration vers l'open source, hébergement en France et suivi, avec un prix lisible." />
   <link rel="canonical" href="https://privatiq.fr/" />
-  <meta name="theme-color" content="#0b0f14" />
+  <meta name="theme-color" content="#F2EDE4" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Privatiq" />
   <meta property="og:locale" content="fr_FR" />
-  <meta property="og:title" content="Privatiq — Reprenez le contrôle de vos données" />
-  <meta property="og:description" content="Privatiq accompagne les PME vers des outils open source auto-hébergés en France : messagerie, fichiers, mots de passe, visio. Audit, migration, formation et support." />
+  <meta property="og:title" content="Privatiq — Vos données. Votre maîtrise." />
+  <meta property="og:description" content="Privatiq rend aux TPE et PME la maîtrise de leurs données : diagnostic, migration vers l'open source, hébergement en France et suivi, avec un prix lisible." />
   <meta property="og:url" content="https://privatiq.fr/" />
   <meta property="og:image" content="https://privatiq.fr/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add('js');</script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Privatiq","url":"https://privatiq.fr","email":"contact@privatiq.fr","description":"Accompagnement des entreprises vers des solutions open source auto-hébergées : audit, migration, formation et support.","areaServed":"FR","logo":"https://privatiq.fr/favicon.svg"}
+  {"@context":"https://schema.org","@type":"ProfessionalService","name":"Privatiq","url":"https://privatiq.fr","email":"contact@privatiq.fr","description":"Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.","areaServed":"FR","logo":"https://privatiq.fr/favicon.svg"}
   </script>
 </head>
 <body>
@@ -28,18 +29,16 @@
 
   <header class="navbar">
     <div class="nav-inner">
-      <a href="index.html" class="nav-logo" aria-label="Privatiq, retour à l'accueil">
-        <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        Privatiq
-      </a>
+      <a href="index.html" class="wordmark" aria-label="Privatiq, retour à l'accueil">Privatiq</a>
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="approche.html">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html">Ressources</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Audit gratuit</a>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Demander un diagnostic</a>
       <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
         <span></span><span></span><span></span>
       </button>
@@ -47,284 +46,151 @@
     <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
         <a href="approche.html">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html">Ressources</a>
         <a href="contact.html">Contact</a>
-        <a href="contact.html" class="btn btn-primary">Demander un audit gratuit</a>
+        <a href="contact.html" class="btn btn-primary">Demander un diagnostic</a>
     </nav>
   </header>
 
   <main id="main">
 
-    <!-- ═══════════ HERO ═══════════ -->
+    <!-- ═══════════ HERO (diapo 1) ═══════════ -->
     <section class="hero">
       <div class="container">
         <div class="hero-grid">
           <div>
-            <span class="eyebrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg> Souveraineté numérique</span>
-            <h1>Reprenez le contrôle<br><span class="gradient-text">de vos données.</span></h1>
+            <h1>Vos données.<br>Votre <span class="hl ul">maîtrise.</span></h1>
             <p class="lead">
-              Messagerie, fichiers, mots de passe, visioconférence : nous remplaçons vos services cloud
-              américains par des outils open source éprouvés, hébergés en France et administrés pour vous.
-              Sans perturber le quotidien de vos équipes.
+              Nous aidons les TPE et PME à reprendre le contrôle de leurs données, pas à pas, grâce à l'open source.
+              Diagnostic, migration, hébergement en France et suivi : un seul interlocuteur, un prix lisible.
             </p>
             <div class="hero-ctas">
-              <a href="contact.html?sujet=audit" class="btn btn-primary btn-lg">Demander un audit gratuit <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-              <a href="services.html" class="btn btn-secondary btn-lg">Découvrir nos services</a>
+              <a href="contact.html?sujet=diagnostic" class="btn btn-primary btn-lg">Demander un diagnostic <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <a href="tarifs.html#calculateur" class="btn btn-secondary btn-lg">Calculer mon prix</a>
             </div>
-            <div class="hero-trust">
-              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Hébergement en France</span>
-              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> 100 % open source</span>
-              <span><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Réversible, sans engagement</span>
-            </div>
+            <p class="hero-foot">Hébergé en France · 100 % open source · Réversible</p>
           </div>
-
-          <div class="hero-visual reveal">
-            <div class="console" role="img" aria-label="Exemple de tableau de bord : quatre services hébergés en France, tous opérationnels">
-              <div class="console-bar"><i></i><i></i><i></i><span>supervision.votre-entreprise.fr</span></div>
-              <div class="console-body">
-                <div class="console-title"><strong>Vos services</strong><small>Datacenter · France</small></div>
-                <div class="svc">
-                  <span class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
-                  <span class="svc-name"><b>Messagerie</b><small>Mailcow · 42 boîtes</small></span>
-                  <span class="status">Opérationnel</span>
-                </div>
-                <div class="svc">
-                  <span class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></span>
-                  <span class="svc-name"><b>Fichiers &amp; agenda</b><small>Nextcloud · 1,2 To</small></span>
-                  <span class="status">Opérationnel</span>
-                </div>
-                <div class="svc">
-                  <span class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M11.5 11.5L22 1M18 5l3 3M15 8l3 3"/></svg></span>
-                  <span class="svc-name"><b>Mots de passe</b><small>Vaultwarden · 2FA actif</small></span>
-                  <span class="status">Opérationnel</span>
-                </div>
-                <div class="svc">
-                  <span class="svc-ico"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span>
-                  <span class="svc-name"><b>Visioconférence</b><small>Jitsi Meet</small></span>
-                  <span class="status">Opérationnel</span>
-                </div>
-                <div class="console-foot">
-                  <div><b>99,9 %</b><small>Disponibilité</small></div>
-                  <div><b>02:00</b><small>Sauvegarde</small></div>
-                  <div><b>0</b><small>Tiers US</small></div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════ LE CONSTAT ═══════════ -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Le constat</span>
-          <h2>Vos données ne vous appartiennent plus vraiment</h2>
-          <p>Mails, contrats, fichiers clients, plans stratégiques : la plupart des entreprises confient l'essentiel de leur patrimoine informationnel à des plateformes dont elles ne maîtrisent ni la localisation, ni les conditions, ni le prix.</p>
-        </div>
-        <div class="grid-3 stagger">
-          <article class="card problem-card">
-            <span class="num" aria-hidden="true">01</span>
-            <div class="card-icon red"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg></div>
-            <h3>Exposition aux lois extraterritoriales</h3>
-            <p>Un fournisseur soumis au droit américain peut être contraint de transmettre vos données aux autorités de son pays (CLOUD Act, FISA), même si elles sont stockées en Europe.</p>
-          </article>
-          <article class="card problem-card">
-            <span class="num" aria-hidden="true">02</span>
-            <div class="card-icon orange"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
-            <h3>Dépendance à un éditeur</h3>
-            <p>Formats propriétaires, intégrations profondes, migration coûteuse : plus vous utilisez une plateforme, plus il est difficile d'en sortir. Et les hausses de tarif s'imposent à vous.</p>
-          </article>
-          <article class="card problem-card">
-            <span class="num" aria-hidden="true">03</span>
-            <div class="card-icon blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18"/><path d="M7 21h10"/><path d="M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0z"/><path d="M19 7l-3 6a3 3 0 0 0 6 0z"/></svg></div>
-            <h3>Conformité RGPD fragile</h3>
-            <p>Les transferts de données personnelles hors de l'UE reposent sur des accords régulièrement contestés en justice. En cas de manquement, c'est votre entreprise qui est responsable.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════ NOTRE RÉPONSE ═══════════ -->
-    <section class="section">
-      <div class="container">
-        <div class="split">
-          <div class="reveal">
-            <span class="eyebrow">Notre réponse</span>
-            <h2>L'open source, hébergé chez vous ou en France</h2>
-            <p style="margin:1.25rem 0">
-              Des logiciels libres éprouvés, utilisés par des administrations et des milliers d'entreprises,
-              installés sur une infrastructure que vous contrôlez. Vos équipes gardent des outils modernes ;
-              vous récupérez la maîtrise de vos données et de vos coûts.
-            </p>
-            <ul class="checklist" style="margin-top:1.75rem">
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Code source public, auditable par tous</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Données hébergées en France, sur vos serveurs ou chez un hébergeur français</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Formats ouverts : vous pouvez partir quand vous voulez</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Pas de licence par utilisateur</li>
+          <div class="golden reveal" aria-label="Pourquoi, comment, quoi">
+            <ul>
+              <li><b>WHY</b> – La maîtrise et la transparence</li>
+              <li><b>HOW</b> – Reprendre le contrôle pas à pas, grâce à l'open source</li>
+              <li><b>WHAT</b> – Diagnostic, migration, hébergement, suivi.</li>
             </ul>
           </div>
-          <div class="reveal">
-            <div class="panel">
-              <p class="panel-title">Nous l'appliquons à nous-mêmes</p>
-              <div class="panel-rows">
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> Notre messagerie <span class="tag">Mailcow</span></div>
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg> Nos fichiers et agendas <span class="tag">Nextcloud</span></div>
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><line x1="6" y1="7" x2="6.01" y2="7"/><line x1="6" y1="17" x2="6.01" y2="17"/></svg> Nos serveurs <span class="tag">Proxmox VE</span></div>
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-4h14v4M12 12V8"/></svg> Notre réseau <span class="tag">OPNsense</span></div>
-              </div>
-              <p class="quote" style="margin-top:1.5rem">
-                « Nous utilisons au quotidien chaque solution que nous déployons. Si elle est assez fiable pour nos données, elle l'est pour les vôtres. »
-              </p>
-            </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ LA QUESTION (diapo 2) ═══════════ -->
+    <section class="section section-rule">
+      <div class="container">
+        <h2 class="big-question reveal">Savez-vous <span class="hl ul">où sont</span> hébergées les données de votre entreprise, et <span class="hl ul">qui</span> peut y accéder&nbsp;?</h2>
+        <div class="pains stagger">
+          <div class="pain">
+            <h3>Coûts en hausse</h3>
+            <p>Les abonnements par utilisateur augmentent chaque année, sans que vous ayez votre mot à dire.</p>
+          </div>
+          <div class="pain">
+            <h3>Cloud Act</h3>
+            <p>Vos fichiers et vos mails sont chez des fournisseurs américains, soumis aux demandes de leurs autorités.</p>
+          </div>
+          <div class="pain">
+            <h3>Réglementation (RGPD)</h3>
+            <p>C'est vous qui êtes responsable des données de vos clients, même quand un prestataire les héberge.</p>
+          </div>
+          <div class="pain">
+            <h3>Manque de compétences</h3>
+            <p>Pas d'informaticien en interne, pas le temps de comparer : on fait confiance au plus connu.</p>
           </div>
         </div>
+        <p class="definition reveal"><strong>Cloud Act :</strong> une loi américaine qui permet aux autorités des États-Unis de demander l'accès aux données gérées par des fournisseurs américains, même lorsqu'elles sont stockées en Europe.</p>
       </div>
     </section>
 
-    <!-- ═══════════ SERVICES ═══════════ -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Ce que nous faisons</span>
-          <h2>Un accompagnement de bout en bout</h2>
-          <p>De l'audit initial à l'autonomie de vos équipes, un seul interlocuteur pour une transition sereine.</p>
+    <!-- ═══════════ TROIS ÉTAPES (diapo 3) ═══════════ -->
+    <section class="steps-split">
+      <div class="steps-photo" role="img" aria-label="Allée de serveurs dans un datacenter"></div>
+      <div class="steps-content">
+        <h2>Trois étapes pour reprendre la main.</h2>
+        <div class="steps stagger">
+          <div class="step">
+            <span class="badge-num">1</span>
+            <p><strong>Diagnostic :</strong> cartographier où sont vos données et qui y accède.</p>
+          </div>
+          <div class="step">
+            <span class="badge-num">2</span>
+            <p><strong>Migration :</strong> passer vos outils vers l'open source.</p>
+          </div>
+          <div class="step">
+            <span class="badge-num">3</span>
+            <p><strong>Maintenance et suivi :</strong> sauvegardes, mises à jour, contrôle.</p>
+          </div>
         </div>
-        <div class="grid-4 stagger">
-          <article class="card">
-            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-            <h3>Audit &amp; conseil</h3>
-            <p>Inventaire de vos outils, de vos flux de données et de vos risques, puis une feuille de route chiffrée.</p>
-            <a href="services.html#audit" class="link-arrow">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </article>
-          <article class="card">
-            <div class="card-icon green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></div>
-            <h3>Migration &amp; déploiement</h3>
-            <p>Installation sécurisée et reprise de l'existant (mails, fichiers, agendas) sans perte ni coupure.</p>
-            <a href="services.html#migration" class="link-arrow">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </article>
-          <article class="card">
-            <div class="card-icon blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
-            <h3>Formation</h3>
-            <p>Ateliers pratiques par profil et guides sur mesure pour que chacun adopte les nouveaux outils.</p>
-            <a href="services.html#formation" class="link-arrow">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </article>
-          <article class="card">
-            <div class="card-icon orange"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
-            <h3>Support &amp; maintenance</h3>
-            <p>Supervision, mises à jour de sécurité, sauvegardes vérifiées et assistance réactive.</p>
-            <a href="services.html#support" class="link-arrow">En savoir plus <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </article>
-        </div>
+        <p class="infra-line">Serveur dédié loué chez OVHcloud · espace isolé par client · tunnel chiffré · pare-feu géré · sauvegardes en France.</p>
+        <div style="margin-top:2rem"><a href="services.html" class="link-arrow">Le détail de nos services <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a></div>
       </div>
     </section>
 
-    <!-- ═══════════ SOLUTIONS ═══════════ -->
+    <!-- ═══════════ CLAIRE (diapo 4) ═══════════ -->
     <section class="section">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Solutions déployées</span>
-          <h2>Des alternatives éprouvées à chaque outil</h2>
-          <p>Nous ne retenons que des logiciels matures, activement maintenus et faciles à prendre en main.</p>
-        </div>
-        <div class="grid-4 stagger">
-          <article class="card solution-card">
-            <div class="solution-head"><div class="solution-logo">NC</div><span class="tag green">Collaboration</span></div>
-            <h3>Nextcloud</h3>
-            <div class="replaces"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Remplace <strong>Google Drive, OneDrive</strong></div>
-            <p>Fichiers, agendas, contacts et édition de documents en ligne, sur vos serveurs.</p>
-            <a href="solutions.html#nextcloud" class="link-arrow">Détails <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </article>
-          <article class="card solution-card">
-            <div class="solution-head"><div class="solution-logo">MC</div><span class="tag green">Messagerie</span></div>
-            <h3>Mailcow</h3>
-            <div class="replaces"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Remplace <strong>Gmail, Exchange Online</strong></div>
-            <p>Messagerie professionnelle complète avec webmail, antispam et authentification DKIM/DMARC.</p>
-            <a href="solutions.html#mailcow" class="link-arrow">Détails <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </article>
-          <article class="card solution-card">
-            <div class="solution-head"><div class="solution-logo">VW</div><span class="tag green">Sécurité</span></div>
-            <h3>Vaultwarden</h3>
-            <div class="replaces"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Remplace <strong>1Password, LastPass</strong></div>
-            <p>Coffre-fort de mots de passe partagé, compatible avec les applications Bitwarden.</p>
-            <a href="solutions.html#vaultwarden" class="link-arrow">Détails <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </article>
-          <article class="card solution-card">
-            <div class="solution-head"><div class="solution-logo">JM</div><span class="tag green">Communication</span></div>
-            <h3>Jitsi Meet</h3>
-            <div class="replaces"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Remplace <strong>Zoom, Google Meet</strong></div>
-            <p>Visioconférence chiffrée dans le navigateur, sans compte ni installation pour vos invités.</p>
-            <a href="solutions.html#jitsi" class="link-arrow">Détails <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-          </article>
-        </div>
-        <div class="center-actions">
-          <a href="solutions.html" class="btn btn-secondary">Voir les 8 solutions du catalogue <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════ POUR QUI ═══════════ -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Pour qui ?</span>
-          <h2>Pensé pour les structures de 5 à 250 personnes</h2>
-          <p>Celles qui manipulent des données sensibles sans avoir forcément une équipe informatique dédiée.</p>
-        </div>
-        <div class="grid-4 stagger">
-          <article class="card audience">
-            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
-            <h3>Professions réglementées</h3>
-            <p>Avocats, experts-comptables, notaires : le secret professionnel s'applique aussi à vos outils numériques.</p>
-          </article>
-          <article class="card audience">
-            <div class="card-icon green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
-            <h3>Santé &amp; médico-social</h3>
-            <p>Cabinets, centres et associations qui traitent des données de santé, parmi les plus sensibles du RGPD.</p>
-          </article>
-          <article class="card audience">
-            <div class="card-icon blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4"/><path d="M8 6h.01M16 6h.01M12 6h.01M8 10h.01M16 10h.01M12 10h.01M8 14h.01M16 14h.01M12 14h.01"/></svg></div>
-            <h3>PME &amp; industrie</h3>
-            <p>Plans, brevets, données clients : protégez votre savoir-faire et réduisez vos abonnements.</p>
-          </article>
-          <article class="card audience">
-            <div class="card-icon orange"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 22h18"/><path d="M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="M12 2l9 5H3z"/></svg></div>
-            <h3>Associations &amp; collectivités</h3>
-            <p>Des outils cohérents avec vos valeurs, hébergés en France, sans coût par utilisateur.</p>
-          </article>
+        <div class="persona">
+          <div class="persona-figure reveal">
+            <img src="img/claire.png" width="380" height="536" alt="Illustration de Claire, gérante d'un cabinet, bras croisés" loading="lazy" />
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Vous vous reconnaissez ?</span>
+            <h2><span class="hl">Claire,</span> gérante d'un cabinet de 15 personnes.</h2>
+            <ul class="thoughts">
+              <li>Pense « Je ne sais pas où sont mes données. »</li>
+              <li>Voit ses abonnements augmenter.</li>
+              <li>Entend « Il faut tout mettre dans le cloud. »</li>
+              <li>Fait confiance à un fournisseur, faute de temps.</li>
+            </ul>
+            <p style="margin-top:1.75rem;font-size:1.08rem">Privatiq est fait pour Claire : des dirigeants de TPE et PME qui veulent garder la main sur leurs données sans devenir experts en informatique.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ═══════════ PROJET TYPE ═══════════ -->
-    <section class="section">
+    <section class="section section-alt section-rule">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header">
           <span class="eyebrow">Projet type</span>
-          <h2>À quoi ressemble une migration ?</h2>
-          <p>Exemple de déroulé pour un cabinet de 15 collaborateurs qui quitte Microsoft 365.</p>
+          <h2>Ce que nous ferions pour le cabinet de Claire.</h2>
+          <p>15 postes sous Microsoft 365, des dossiers clients sensibles, aucune équipe informatique.</p>
         </div>
         <div class="case reveal">
           <div class="case-intro">
-            <span class="tag">Cabinet d'expertise comptable</span>
-            <h3>15 postes, 6 semaines, zéro interruption</h3>
-            <p>Objectif : sortir les données clients d'un cloud américain avant la période fiscale, sans changer les habitudes de travail de l'équipe.</p>
+            <span class="tag fill">Cabinet · 15 personnes</span>
+            <h3>Six semaines, sans interruption.</h3>
+            <p>Objectif : sortir les données clients d'un cloud américain, sans changer les habitudes de l'équipe.</p>
             <div class="case-swap">
               <div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg> <s>Exchange Online</s> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg> <b>Mailcow</b></div>
               <div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg> <s>OneDrive / SharePoint</s> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg> <b>Nextcloud</b></div>
-              <div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M11.5 11.5L22 1M18 5l3 3M15 8l3 3"/></svg> <s>Mots de passe dans Excel</s> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg> <b>Vaultwarden</b></div>
+              <div><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5.5"/><path d="M11.5 11.5L22 1M18 5l3 3M15 8l3 3"/></svg> <s>Mots de passe dans un tableur</s> <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg> <b>Vaultwarden</b></div>
+            </div>
+            <div class="case-budget">
+              <p class="panel-title" style="margin-bottom:.25rem">Budget</p>
+              <table class="calc-table">
+                <tr><td>Machine S (messagerie) + machine M (fichiers)</td><td>250 €</td></tr>
+                <tr><td>15 utilisateurs × 5 €</td><td>75 €</td></tr>
+                <tr class="total"><td>Abonnement mensuel HT</td><td>325 €</td></tr>
+                <tr><td>Diagnostic + mise en place + 5 jours de migration</td><td>5 200 €</td></tr>
+              </table>
             </div>
           </div>
           <div class="timeline">
             <div class="tl-item">
               <div class="tl-when">Sem. 1</div>
-              <div class="tl-body"><h4>Audit</h4><p>Inventaire des 15 boîtes mail, de 480 Go de fichiers et des accès partagés.</p></div>
+              <div class="tl-body"><h4>Diagnostic</h4><p>Inventaire des 15 boîtes mail, de 480 Go de fichiers et des accès partagés. Rapport et devis définitif.</p></div>
             </div>
             <div class="tl-item">
               <div class="tl-when">Sem. 2–3</div>
-              <div class="tl-body"><h4>Déploiement en parallèle</h4><p>Serveurs installés chez un hébergeur français, synchronisation continue des mails et des fichiers.</p></div>
+              <div class="tl-body"><h4>Mise en place</h4><p>Création de l'espace isolé du cabinet sur notre serveur en France, puis synchronisation continue des mails et des fichiers.</p></div>
             </div>
             <div class="tl-item">
               <div class="tl-when">Sem. 4</div>
@@ -332,58 +198,94 @@
             </div>
             <div class="tl-item">
               <div class="tl-when">Sem. 5–6</div>
-              <div class="tl-body"><h4>Formation &amp; suivi</h4><p>Deux ateliers d'une heure, un guide d'une page par outil, puis la résiliation des anciens abonnements.</p></div>
+              <div class="tl-body"><h4>Prise en main &amp; suivi</h4><p>Deux ateliers d'une heure, un guide d'une page par outil, puis la résiliation des anciens abonnements.</p></div>
             </div>
-            <p class="note">Scénario illustratif : chaque projet est dimensionné après l'audit.</p>
+            <p class="note">Scénario illustratif. Le devis définitif est établi après le diagnostic.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══════════ REPÈRES ═══════════ -->
-    <section class="section section-alt">
+    <!-- ═══════════ POSITIONNEMENT (diapo 5) ═══════════ -->
+    <section class="section section-rule">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Repères</span>
-          <h2>Le cadre juridique en quatre chiffres</h2>
-          <p>Pourquoi la localisation de vos données est devenue une question de direction, pas seulement d'informatique.</p>
+        <div class="section-header">
+          <span class="eyebrow">Pourquoi Privatiq</span>
+          <h2>Il manquait <span class="hl ul">quelqu'un</span> entre les deux.</h2>
         </div>
-        <div class="facts stagger">
-          <div class="fact">
-            <span class="fact-num gradient-text">2018</span>
-            <p>Adoption du <strong>CLOUD Act</strong> : les fournisseurs américains doivent répondre aux réquisitions de leurs autorités, quel que soit le pays où les données sont stockées.</p>
-            <span class="fact-src">Loi fédérale américaine</span>
+        <div class="positioning">
+          <div class="positioning-text reveal">
+            <p><strong>Hébergeurs :</strong> ils fournissent le serveur, pas l'accompagnement (VPS dès ~ 7 € par mois).</p>
+            <p><strong>Clouds SecNumCloud :</strong> très sûrs, mais pensés pour les grands comptes (~ 300 à 500 € par mois).</p>
+            <p><strong>Microsoft, Google, Dropbox :</strong> simples, mais soumis au Cloud Act.</p>
+            <p><strong>Privatiq :</strong> la transparence de l'open source et un accompagnement de bout en bout, à la taille d'une PME.</p>
           </div>
-          <div class="fact">
-            <span class="fact-num gradient-text">2020</span>
-            <p>L'arrêt <strong>Schrems II</strong> invalide le Privacy Shield, le cadre qui encadrait les transferts de données personnelles vers les États-Unis.</p>
-            <span class="fact-src">CJUE, C-311/18</span>
-          </div>
-          <div class="fact">
-            <span class="fact-num gradient-text">4 %</span>
-            <p>Du chiffre d'affaires mondial annuel, ou 20 M€ si ce montant est plus élevé : le plafond des amendes prévues par le RGPD.</p>
-            <span class="fact-src">RGPD, article 83</span>
-          </div>
-          <div class="fact">
-            <span class="fact-num gradient-text">72 h</span>
-            <p>Le délai pour notifier une violation de données à la CNIL. Encore faut-il savoir où sont vos données et qui y a accès.</p>
-            <span class="fact-src">RGPD, article 33</span>
+          <div class="reveal">
+            <div class="chart" role="img" aria-label="Positionnement : Privatiq offre le plus d'accompagnement et de transparence, devant Cloud Temple, Numspot, OVHcloud, OuiHeberg, Microsoft et Google">
+              <span class="arrow-y"></span><span class="arrow-x"></span>
+              <span class="axis-y">Accompagnement</span>
+              <span class="axis-x">Transparence et maîtrise</span>
+              <span class="dot" style="left:8%;bottom:10%">Google</span>
+              <span class="dot" style="left:9%;bottom:21%">Microsoft</span>
+              <span class="dot" style="left:20%;bottom:40%">OuiHeberg</span>
+              <span class="dot" style="left:21%;bottom:51%">OVHcloud</span>
+              <span class="dot" style="left:42%;bottom:66%">Numspot</span>
+              <span class="dot" style="left:43%;bottom:76%">Cloud Temple</span>
+              <span class="dot us" style="left:82%;bottom:88%">Privatiq</span>
+            </div>
+            <p class="note">Positionnement qualitatif, notre analyse. Sources : sites des acteurs, legiscope.com, kolonell.com.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══════════ CTA ═══════════ -->
-    <section class="section">
+    <!-- ═══════════ TARIFS (diapo 6) ═══════════ -->
+    <section class="section section-alt section-rule">
       <div class="container">
-        <div class="cta-banner reveal">
-          <span class="eyebrow">Premier pas</span>
-          <h2>Faites le point sur vos dépendances</h2>
-          <p>L'audit initial est offert aux structures de moins de 50 personnes. Vous repartez avec une cartographie de vos outils et une feuille de route réaliste, que vous travailliez ensuite avec nous ou non.</p>
-          <div class="actions">
-            <a href="contact.html?sujet=audit" class="btn btn-primary btn-lg">Demander mon audit gratuit <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-            <a href="approche.html" class="btn btn-secondary btn-lg">Notre approche</a>
-          </div>
+        <div class="section-header">
+          <span class="eyebrow">Tarifs</span>
+          <h2>Vous payez ce que vous <span class="ul">utilisez.</span></h2>
+        </div>
+        <p class="formula reveal">50 € de base + 3 € par vCPU + 8 € par Go de RAM + 0,12 € par Go de stockage + 5 € par utilisateur.</p>
+        <div class="tiers stagger">
+          <div class="tier-box"><div>
+            <p class="tier-size">S</p>
+            <span class="tier-price hl">100 €</span>
+            <p class="per">par mois</p>
+            <p class="spec">(2 vCPU · 4 Go · 100 Go)</p>
+          </div></div>
+          <div class="tier-box"><div>
+            <p class="tier-size">M</p>
+            <span class="tier-price hl">150 €</span>
+            <p class="per">par mois</p>
+            <p class="spec">(4 vCPU · 8 Go · 200 Go)</p>
+          </div></div>
+          <div class="tier-box"><div>
+            <p class="tier-size">L</p>
+            <span class="tier-price hl">250 €</span>
+            <p class="per">par mois</p>
+            <p class="spec">(8 vCPU · 16 Go · 400 Go)</p>
+          </div></div>
+        </div>
+        <div class="pricing-foot reveal">
+          <p><strong>Client moyen :</strong> 100 + 150 + 10 utilisateurs × 5 € = <strong>300 € par mois</strong> HT.</p>
+          <p><strong>Repères :</strong> VPS nu ~ 7 € · serveurs managés 100 à 400 € · SecNumCloud 300 à 500 €.</p>
+        </div>
+        <div class="actions" style="margin-top:2.25rem">
+          <a href="tarifs.html#calculateur" class="btn btn-primary btn-lg">Calculer mon prix <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="tarifs.html" class="btn btn-secondary btn-lg">Tous les tarifs</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CONCLUSION (diapo 10) ═══════════ -->
+    <section class="section section-rule closing">
+      <div class="container">
+        <h2 class="reveal">Nous ne vendons pas de l'hébergement. Nous vous rendons <span class="hl ul">la maîtrise</span> de vos données.</h2>
+        <p class="reveal">Le diagnostic est la porte d'entrée : en deux jours, vous savez où sont vos données, qui y accède, et ce qu'il faudrait changer.</p>
+        <div class="actions">
+          <a href="contact.html?sujet=diagnostic" class="btn btn-primary btn-lg">Demander un diagnostic <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="approche.html" class="btn btn-secondary btn-lg">Notre approche</a>
         </div>
       </div>
     </section>
@@ -393,11 +295,9 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="nav-logo">
-            <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            Privatiq
-          </a>
-          <p>Nous aidons les entreprises à reprendre le contrôle de leurs données avec des solutions open source auto-hébergées en France.</p>
+          <a href="index.html" class="wordmark">Privatiq</a>
+          <p class="tagline">Vos données. Votre <span class="hl">maîtrise.</span></p>
+          <p>Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.</p>
           <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
         </div>
         <div class="footer-col">
@@ -413,17 +313,18 @@
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html#audit">Audit &amp; conseil</a></li>
-            <li><a href="services.html#migration">Migration &amp; déploiement</a></li>
-            <li><a href="services.html#formation">Formation</a></li>
-            <li><a href="services.html#support">Support &amp; maintenance</a></li>
+            <li><a href="services.html#diagnostic">Diagnostic</a></li>
+            <li><a href="services.html#migration">Migration</a></li>
+            <li><a href="services.html#hebergement">Hébergement</a></li>
+            <li><a href="services.html#suivi">Maintenance &amp; suivi</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; calculateur</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
           <ul>
             <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
-            <li><a href="contact.html?sujet=audit">Demander un audit</a></li>
+            <li><a href="contact.html?sujet=diagnostic">Demander un diagnostic</a></li>
             <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
             <li><a href="contact.html#faq">Questions fréquentes</a></li>
           </ul>

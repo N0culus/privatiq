@@ -6,7 +6,7 @@
   <title>Migrer sa messagerie d'entreprise vers une solution auto-hébergée — Privatiq</title>
   <meta name="description" content="Guide pas à pas pour quitter Microsoft 365 ou Google Workspace et passer à Mailcow : inventaire, DNS, SPF, DKIM, DMARC, synchronisation des boîtes et bascule sans perte." />
   <link rel="canonical" href="https://privatiq.fr/article-migration-messagerie.html" />
-  <meta name="theme-color" content="#0b0f14" />
+  <meta name="theme-color" content="#F2EDE4" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Privatiq" />
   <meta property="og:locale" content="fr_FR" />
@@ -16,6 +16,7 @@
   <meta property="og:image" content="https://privatiq.fr/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add('js');</script>
@@ -25,18 +26,16 @@
 
   <header class="navbar">
     <div class="nav-inner">
-      <a href="index.html" class="nav-logo" aria-label="Privatiq, retour à l'accueil">
-        <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        Privatiq
-      </a>
+      <a href="index.html" class="wordmark" aria-label="Privatiq, retour à l'accueil">Privatiq</a>
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="approche.html">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html" aria-current="page">Ressources</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Audit gratuit</a>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Demander un diagnostic</a>
       <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
         <span></span><span></span><span></span>
       </button>
@@ -44,10 +43,11 @@
     <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
         <a href="approche.html">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html" aria-current="page">Ressources</a>
         <a href="contact.html">Contact</a>
-        <a href="contact.html" class="btn btn-primary">Demander un audit gratuit</a>
+        <a href="contact.html" class="btn btn-primary">Demander un diagnostic</a>
     </nav>
   </header>
 
@@ -147,11 +147,9 @@ autoconfig.exemple.fr.       CNAME mail.exemple.fr.</code></pre>
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="nav-logo">
-            <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            Privatiq
-          </a>
-          <p>Nous aidons les entreprises à reprendre le contrôle de leurs données avec des solutions open source auto-hébergées en France.</p>
+          <a href="index.html" class="wordmark">Privatiq</a>
+          <p class="tagline">Vos données. Votre <span class="hl">maîtrise.</span></p>
+          <p>Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.</p>
           <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
         </div>
         <div class="footer-col">
@@ -167,17 +165,18 @@ autoconfig.exemple.fr.       CNAME mail.exemple.fr.</code></pre>
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html#audit">Audit &amp; conseil</a></li>
-            <li><a href="services.html#migration">Migration &amp; déploiement</a></li>
-            <li><a href="services.html#formation">Formation</a></li>
-            <li><a href="services.html#support">Support &amp; maintenance</a></li>
+            <li><a href="services.html#diagnostic">Diagnostic</a></li>
+            <li><a href="services.html#migration">Migration</a></li>
+            <li><a href="services.html#hebergement">Hébergement</a></li>
+            <li><a href="services.html#suivi">Maintenance &amp; suivi</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; calculateur</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
           <ul>
             <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
-            <li><a href="contact.html?sujet=audit">Demander un audit</a></li>
+            <li><a href="contact.html?sujet=diagnostic">Demander un diagnostic</a></li>
             <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
             <li><a href="contact.html#faq">Questions fréquentes</a></li>
           </ul>

@@ -4,18 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Notre approche — Privatiq</title>
-  <meta name="description" content="Pourquoi la souveraineté numérique est devenue un enjeu stratégique pour les entreprises, et comment l'open source auto-hébergé y répond concrètement. La méthode Privatiq en 5 étapes." />
+  <meta name="description" content="La maîtrise et la transparence, pas à pas, grâce à l'open source. Pourquoi la localisation des données est un enjeu pour les PME, et comment Privatiq y répond." />
   <link rel="canonical" href="https://privatiq.fr/approche.html" />
-  <meta name="theme-color" content="#0b0f14" />
+  <meta name="theme-color" content="#F2EDE4" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Privatiq" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:title" content="Notre approche — Privatiq" />
-  <meta property="og:description" content="Pourquoi la souveraineté numérique est devenue un enjeu stratégique pour les entreprises, et comment l'open source auto-hébergé y répond concrètement. La méthode Privatiq en 5 étapes." />
+  <meta property="og:description" content="La maîtrise et la transparence, pas à pas, grâce à l'open source. Pourquoi la localisation des données est un enjeu pour les PME, et comment Privatiq y répond." />
   <meta property="og:url" content="https://privatiq.fr/approche.html" />
   <meta property="og:image" content="https://privatiq.fr/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add('js');</script>
@@ -25,18 +26,16 @@
 
   <header class="navbar">
     <div class="nav-inner">
-      <a href="index.html" class="nav-logo" aria-label="Privatiq, retour à l'accueil">
-        <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        Privatiq
-      </a>
+      <a href="index.html" class="wordmark" aria-label="Privatiq, retour à l'accueil">Privatiq</a>
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="approche.html" aria-current="page">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html">Ressources</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Audit gratuit</a>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Demander un diagnostic</a>
       <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
         <span></span><span></span><span></span>
       </button>
@@ -44,10 +43,11 @@
     <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
         <a href="approche.html" aria-current="page">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html">Ressources</a>
         <a href="contact.html">Contact</a>
-        <a href="contact.html" class="btn btn-primary">Demander un audit gratuit</a>
+        <a href="contact.html" class="btn btn-primary">Demander un diagnostic</a>
     </nav>
   </header>
 
@@ -55,200 +55,162 @@
 
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">Notre vision</span>
-        <h1>Notre approche</h1>
-        <p>Comprendre pourquoi la dépendance numérique est un risque, et comment en sortir progressivement grâce à l'open source.</p>
+        <span class="eyebrow">Notre approche</span>
+        <h1>La maîtrise et la <span class="hl ul">transparence.</span></h1>
+        <p>Reprendre le contrôle de ses données ne demande ni de tout changer d'un coup, ni de devenir expert. Cela demande une méthode, des outils ouverts et quelqu'un pour vous accompagner.</p>
       </div>
     </section>
 
-    <!-- ═══════════ QUESTION CENTRALE ═══════════ -->
+    <!-- ═══════════ WHY / HOW / WHAT ═══════════ -->
     <section class="section">
-      <div class="container container-narrow">
-        <div class="cta-banner reveal" style="padding:2.75rem 2.25rem;margin-bottom:3.5rem">
-          <span class="eyebrow"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg> Question centrale</span>
-          <h2 style="font-size:clamp(1.2rem,2.6vw,1.5rem);font-style:italic;line-height:1.5">« Dans quelle mesure les entreprises peuvent-elles reprendre le contrôle de leurs données ? »</h2>
-          <p style="margin:1rem auto 0">Cette question guide notre offre comme nos travaux de recherche sur la souveraineté numérique en entreprise.</p>
+      <div class="container">
+        <div class="grid-3 stagger">
+          <article class="card static">
+            <p class="tier-size" style="text-align:left;font-size:2.2rem"><span class="hl">Why</span></p>
+            <h3>La maîtrise et la transparence</h3>
+            <p>Vous devez savoir où sont vos données, qui peut y accéder et combien cela vous coûte. Aujourd'hui, la plupart des PME ne peuvent répondre à aucune de ces trois questions.</p>
+          </article>
+          <article class="card static">
+            <p class="tier-size" style="text-align:left;font-size:2.2rem"><span class="hl">How</span></p>
+            <h3>Pas à pas, grâce à l'open source</h3>
+            <p>Des logiciels libres, au code public et auditable, hébergés en France. Nous avançons service par service, sans interrompre votre activité.</p>
+          </article>
+          <article class="card static">
+            <p class="tier-size" style="text-align:left;font-size:2.2rem"><span class="hl">What</span></p>
+            <h3>Diagnostic, migration, hébergement, suivi</h3>
+            <p>Un accompagnement complet, de la cartographie de vos données jusqu'à la maintenance au quotidien, avec un prix lisible.</p>
+          </article>
         </div>
+      </div>
+    </section>
 
+    <!-- ═══════════ LE CONSTAT ═══════════ -->
+    <section class="section section-alt section-rule">
+      <div class="container container-narrow">
         <div class="prose reveal">
-          <h2 style="margin-top:0">Un constat préoccupant</h2>
+          <span class="eyebrow">Le constat</span>
+          <h2 style="margin-top:0">« Il faut tout mettre dans le cloud. »</h2>
           <p>
-            En vingt ans, les entreprises ont progressivement confié l'essentiel de leur informatique à des services cloud centralisés.
-            Cette transition, motivée par la simplicité et des coûts de démarrage faibles, a créé une dépendance structurelle
-            envers une poignée d'acteurs, majoritairement américains.
+            En vingt ans, les entreprises ont confié l'essentiel de leur informatique à quelques grands services en ligne.
+            C'était simple et peu coûteux au départ. Le résultat, c'est une dépendance profonde à une poignée d'acteurs,
+            majoritairement américains, dont les prix augmentent et dont les règles changent sans vous.
           </p>
           <p>
-            Aujourd'hui, la correspondance professionnelle, les dossiers RH, le code source, les plans stratégiques ou les fichiers
-            clients sont hébergés par des fournisseurs soumis au <strong>CLOUD Act</strong>. Cette loi permet aux autorités américaines
-            d'exiger l'accès à ces données sans passer par la coopération judiciaire européenne.
+            Ces fournisseurs sont soumis au <strong>CLOUD Act</strong>, qui permet aux autorités américaines de leur demander
+            l'accès aux données de leurs clients, y compris lorsqu'elles sont stockées en Europe. Dans le même temps, le
+            <strong>RGPD</strong> vous rend responsable des données personnelles que vous confiez à ces prestataires.
           </p>
           <p>
-            La question n'est donc plus « faut-il reprendre le contrôle ? », mais <strong>« comment le faire sans perturber l'activité ? »</strong>
-            C'est précisément ce à quoi Privatiq répond.
+            La question n'est donc plus « faut-il reprendre le contrôle ? », mais <strong>« comment le faire sans perturber l'activité,
+            et sans compétences informatiques en interne ? »</strong> C'est précisément la réponse que Privatiq apporte.
           </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ REPÈRES ═══════════ -->
+    <section class="section section-rule">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Repères</span>
+          <h2>Le cadre juridique en quatre chiffres.</h2>
+        </div>
+        <div class="facts stagger">
+          <div class="fact">
+            <span class="fact-num hl">2018</span>
+            <p>Adoption du <strong>CLOUD Act</strong> : les fournisseurs américains doivent répondre aux demandes de leurs autorités, où que les données soient stockées.</p>
+            <span class="fact-src">Loi fédérale américaine</span>
+          </div>
+          <div class="fact">
+            <span class="fact-num hl">2020</span>
+            <p>L'arrêt <strong>Schrems II</strong> invalide le Privacy Shield, qui encadrait les transferts de données personnelles vers les États-Unis.</p>
+            <span class="fact-src">CJUE, C-311/18</span>
+          </div>
+          <div class="fact">
+            <span class="fact-num hl">4 %</span>
+            <p>Du chiffre d'affaires mondial annuel, ou 20 M€ si ce montant est plus élevé : le plafond des amendes prévues par le RGPD.</p>
+            <span class="fact-src">RGPD, article 83</span>
+          </div>
+          <div class="fact">
+            <span class="fact-num hl">72 h</span>
+            <p>Le délai pour notifier une violation de données à la CNIL. Encore faut-il savoir où sont vos données et qui y accède.</p>
+            <span class="fact-src">RGPD, article 33</span>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- ═══════════ POURQUOI L'OPEN SOURCE ═══════════ -->
-    <section class="section section-alt">
+    <section class="section section-alt section-rule">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header">
           <span class="eyebrow">Notre conviction</span>
           <h2>Pourquoi l'open source ?</h2>
-          <p>Ce n'est pas seulement une question de coût : c'est un modèle qui rend le contrôle à ceux qui utilisent le logiciel.</p>
+          <p>Parce que la maîtrise commence par la possibilité de vérifier, et de partir.</p>
         </div>
         <div class="grid-2 stagger">
           <article class="card">
             <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
-            <h3>Transparence totale</h3>
-            <p>Le code source est public. Chercheurs, entreprises et experts en sécurité peuvent vérifier ce que fait réellement le logiciel, sans dépendre de la parole de l'éditeur.</p>
+            <h3>Transparence</h3>
+            <p>Le code source est public. Chacun peut vérifier ce que fait réellement le logiciel, sans dépendre de la parole de l'éditeur.</p>
           </article>
           <article class="card">
-            <div class="card-icon green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg></div>
-            <h3>Aucun enfermement</h3>
-            <p>Vous restez libres de changer d'hébergeur, de prestataire ou d'administrer vous-mêmes votre infrastructure. Vos données sont stockées dans des formats ouverts et portables.</p>
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg></div>
+            <h3>Réversibilité</h3>
+            <p>Vos données sont stockées dans des formats ouverts. Si vous nous quittez, vous repartez avec tout, et les mêmes logiciels fonctionnent ailleurs.</p>
           </article>
           <article class="card">
-            <div class="card-icon blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-            <h3>Une communauté mondiale</h3>
-            <p>Des milliers de contributeurs, d'entreprises et d'administrations améliorent ces logiciels en continu. Cette intelligence collective produit des outils robustes et régulièrement audités.</p>
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+            <h3>Robustesse</h3>
+            <p>Nextcloud, Proxmox ou Mailcow sont utilisés par des milliers d'organisations et améliorés en continu par leurs communautés.</p>
           </article>
           <article class="card">
-            <div class="card-icon orange"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 6.5A7 7 0 1 0 18.5 17.5"/><path d="M4 10h10M4 14h10"/></svg></div>
-            <h3>Des coûts maîtrisés</h3>
-            <p>Pas de licence par utilisateur ni de hausse tarifaire imposée. Vous payez l'hébergement et l'accompagnement, des postes prévisibles qui n'augmentent pas avec vos effectifs.</p>
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 6.5A7 7 0 1 0 18.5 17.5"/><path d="M4 10h10M4 14h10"/></svg></div>
+            <h3>Prix lisible</h3>
+            <p>Pas de licence d'éditeur révisée chaque année : vous payez des ressources et un service, au prix affiché sur notre site.</p>
           </article>
         </div>
       </div>
     </section>
 
     <!-- ═══════════ COMPARATIF ═══════════ -->
-    <section class="section">
+    <section class="section section-rule">
       <div class="container">
-        <div class="section-header reveal">
+        <div class="section-header">
           <span class="eyebrow">Comparatif</span>
-          <h2>Cloud propriétaire ou open source auto-hébergé ?</h2>
-          <p>Ce que vous gagnez, et ce que cela demande, critère par critère.</p>
+          <h2>Cloud américain ou Privatiq ?</h2>
         </div>
         <div class="table-wrap reveal">
           <table class="compare">
             <thead>
               <tr>
                 <th scope="col">Critère</th>
-                <th scope="col">Cloud propriétaire</th>
-                <th scope="col" class="hl">Open source auto-hébergé</th>
+                <th scope="col">Microsoft, Google, Dropbox</th>
+                <th scope="col" class="hl">Privatiq</th>
               </tr>
             </thead>
             <tbody>
-              <tr><td>Localisation des données</td><td class="no">Choisie par le fournisseur</td><td class="yes">Vos serveurs ou un hébergeur français</td></tr>
-              <tr><td>Droit applicable</td><td class="no">Soumis au droit américain (CLOUD Act)</td><td class="yes">Droit français et européen uniquement</td></tr>
+              <tr><td>Localisation des données</td><td class="mid">Choisie par le fournisseur</td><td class="yes">Serveur dédié OVHcloud, en France</td></tr>
+              <tr><td>Droit applicable</td><td class="no">Soumis au CLOUD Act</td><td class="yes">Droit français et européen</td></tr>
               <tr><td>Transparence du code</td><td class="no">Code fermé</td><td class="yes">Code public et auditable</td></tr>
-              <tr><td>Réversibilité</td><td class="no">Sortie longue et coûteuse</td><td class="yes">Formats ouverts, migration libre</td></tr>
-              <tr><td>Coût dans le temps</td><td class="no">Abonnement par utilisateur, révisé par l'éditeur</td><td class="yes">Coût fixe, indépendant du nombre d'utilisateurs</td></tr>
-              <tr><td>Personnalisation</td><td class="no">Limitée aux options proposées</td><td class="yes">Complète (extensions, intégrations)</td></tr>
-              <tr><td>Fin de vie d'un produit</td><td class="no">Décidée par l'éditeur</td><td class="yes">Vous maîtrisez le cycle de vie</td></tr>
-              <tr><td>Administration</td><td class="yes">Assurée par le fournisseur</td><td class="mid">À prévoir : en interne ou via notre support</td></tr>
+              <tr><td>Isolation</td><td class="mid">Infrastructure mutualisée</td><td class="yes">Espace isolé par client</td></tr>
+              <tr><td>Réversibilité</td><td class="no">Sortie longue et coûteuse</td><td class="yes">Formats ouverts, export à tout moment</td></tr>
+              <tr><td>Prix</td><td class="no">Par utilisateur, révisé par l'éditeur</td><td class="yes">Formule publique, calculateur en ligne</td></tr>
+              <tr><td>Accompagnement</td><td class="no">Support générique</td><td class="yes">Un interlocuteur qui connaît votre installation</td></tr>
+              <tr><td>Simplicité de démarrage</td><td class="yes">Immédiate</td><td class="mid">Diagnostic puis migration de quelques semaines</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <!-- ═══════════ MÉTHODOLOGIE ═══════════ -->
-    <section class="section section-alt">
+    <section class="section section-alt section-rule closing">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Comment nous travaillons</span>
-          <h2>Notre méthodologie</h2>
-          <p>Une démarche par étapes qui limite les risques de la transition et place l'adoption par les utilisateurs au centre.</p>
-        </div>
-        <div class="method-grid stagger">
-          <article class="card method-item">
-            <span class="step-badge">Étape 01</span>
-            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></div>
-            <h3>Audit complet</h3>
-            <p>Nous cartographions vos flux de données, identifions les dépendances critiques, évaluons les risques RGPD et mesurons le coût réel de vos abonnements.</p>
-            <ul class="bullets">
-              <li>Inventaire des outils utilisés</li>
-              <li>Analyse des flux de données</li>
-              <li>Évaluation des risques juridiques</li>
-              <li>Coût total de possession</li>
-            </ul>
-          </article>
-          <article class="card method-item">
-            <span class="step-badge">Étape 02</span>
-            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
-            <h3>Feuille de route</h3>
-            <p>Nous construisons avec vous un plan de migration priorisé et adapté à votre organisation. Chaque étape est validée avant de passer à la suivante.</p>
-            <ul class="bullets">
-              <li>Priorisation des migrations</li>
-              <li>Calendrier réaliste</li>
-              <li>Identification des risques</li>
-              <li>Indicateurs de réussite</li>
-            </ul>
-          </article>
-          <article class="card method-item">
-            <span class="step-badge">Étape 03</span>
-            <div class="card-icon green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><line x1="6" y1="7" x2="6.01" y2="7"/><line x1="6" y1="17" x2="6.01" y2="17"/></svg></div>
-            <h3>Déploiement progressif</h3>
-            <p>Nous commençons par les services les moins critiques. Les nouveaux systèmes tournent en parallèle des anciens jusqu'à la bascule.</p>
-            <ul class="bullets">
-              <li>Déploiement par phases</li>
-              <li>Reprise des données existantes</li>
-              <li>Tests en environnement de recette</li>
-              <li>Bascule planifiée</li>
-            </ul>
-          </article>
-          <article class="card method-item">
-            <span class="step-badge">Étape 04</span>
-            <div class="card-icon blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
-            <h3>Formation des équipes</h3>
-            <p>L'adoption conditionne la réussite. Nous formons chaque profil avec des ateliers pratiques et des supports simples.</p>
-            <ul class="bullets">
-              <li>Ateliers par profil</li>
-              <li>Guides personnalisés</li>
-              <li>Accompagnement au changement</li>
-              <li>Support après la bascule</li>
-            </ul>
-          </article>
-          <article class="card method-item">
-            <span class="step-badge">Étape 05</span>
-            <div class="card-icon orange"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
-            <h3>Suivi &amp; autonomie</h3>
-            <p>Nous assurons les mises à jour et la supervision, et transférons progressivement les compétences à vos équipes.</p>
-            <ul class="bullets">
-              <li>Supervision et alertes</li>
-              <li>Mises à jour de sécurité</li>
-              <li>Transfert de compétences</li>
-              <li>Documentation d'exploitation</li>
-            </ul>
-          </article>
-          <article class="card method-item result">
-            <span class="step-badge">Résultat</span>
-            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
-            <h3>Votre souveraineté numérique</h3>
-            <p>Une infrastructure sous votre contrôle, hébergée en France, dont vous maîtrisez les coûts, les données et l'évolution.</p>
-            <ul class="bullets">
-              <li>Données localisées et maîtrisées</li>
-              <li>Conformité RGPD documentée</li>
-              <li>Coûts prévisibles</li>
-              <li>Équipes formées et autonomes</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="cta-banner reveal">
-          <h2>Commençons par un échange</h2>
-          <p>Chaque organisation est différente. Parlons de vos enjeux et voyons ensemble par où commencer.</p>
-          <div class="actions">
-            <a href="contact.html" class="btn btn-primary btn-lg">Prendre rendez-vous <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-            <a href="services.html" class="btn btn-secondary btn-lg">Nos services</a>
-          </div>
+        <h2 class="reveal">Vos données. Votre <span class="hl ul">maîtrise.</span></h2>
+        <p class="reveal">Commençons par un échange : parlez-nous de vos outils, nous vous dirons par où commencer.</p>
+        <div class="actions">
+          <a href="contact.html?sujet=diagnostic" class="btn btn-primary btn-lg">Demander un diagnostic <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="services.html" class="btn btn-secondary btn-lg">Nos services</a>
         </div>
       </div>
     </section>
@@ -258,11 +220,9 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="nav-logo">
-            <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            Privatiq
-          </a>
-          <p>Nous aidons les entreprises à reprendre le contrôle de leurs données avec des solutions open source auto-hébergées en France.</p>
+          <a href="index.html" class="wordmark">Privatiq</a>
+          <p class="tagline">Vos données. Votre <span class="hl">maîtrise.</span></p>
+          <p>Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.</p>
           <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
         </div>
         <div class="footer-col">
@@ -278,17 +238,18 @@
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html#audit">Audit &amp; conseil</a></li>
-            <li><a href="services.html#migration">Migration &amp; déploiement</a></li>
-            <li><a href="services.html#formation">Formation</a></li>
-            <li><a href="services.html#support">Support &amp; maintenance</a></li>
+            <li><a href="services.html#diagnostic">Diagnostic</a></li>
+            <li><a href="services.html#migration">Migration</a></li>
+            <li><a href="services.html#hebergement">Hébergement</a></li>
+            <li><a href="services.html#suivi">Maintenance &amp; suivi</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; calculateur</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
           <ul>
             <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
-            <li><a href="contact.html?sujet=audit">Demander un audit</a></li>
+            <li><a href="contact.html?sujet=diagnostic">Demander un diagnostic</a></li>
             <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
             <li><a href="contact.html#faq">Questions fréquentes</a></li>
           </ul>

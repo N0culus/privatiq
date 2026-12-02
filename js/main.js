@@ -134,6 +134,14 @@
     var select = form.querySelector('#subject');
     if (preset && select && select.querySelector('option[value="' + preset + '"]')) select.value = preset;
 
+    // Estimation transmise par le calculateur de la page Tarifs
+    var estimation = params.get('estimation');
+    var msg = form.querySelector('#message');
+    if (estimation && msg && !msg.value) {
+      msg.value = 'Bonjour,\n\nJe souhaite recevoir un devis sur la base de cette estimation :\n\n' +
+        estimation.slice(0, 1500) + '\n\nNotre contexte : ';
+    }
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var firstInvalid = null;

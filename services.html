@@ -4,18 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Nos services — Privatiq</title>
-  <meta name="description" content="Audit & conseil, migration & déploiement, formation des équipes, support & maintenance : l'accompagnement complet de Privatiq vers l'open source auto-hébergé." />
+  <meta name="description" content="Diagnostic, migration vers l'open source, hébergement sur serveur dédié en France, maintenance et suivi : l'accompagnement complet de Privatiq pour les TPE et PME." />
   <link rel="canonical" href="https://privatiq.fr/services.html" />
-  <meta name="theme-color" content="#0b0f14" />
+  <meta name="theme-color" content="#F2EDE4" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Privatiq" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:title" content="Nos services — Privatiq" />
-  <meta property="og:description" content="Audit & conseil, migration & déploiement, formation des équipes, support & maintenance : l'accompagnement complet de Privatiq vers l'open source auto-hébergé." />
+  <meta property="og:description" content="Diagnostic, migration vers l'open source, hébergement sur serveur dédié en France, maintenance et suivi : l'accompagnement complet de Privatiq pour les TPE et PME." />
   <meta property="og:url" content="https://privatiq.fr/services.html" />
   <meta property="og:image" content="https://privatiq.fr/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add('js');</script>
@@ -25,18 +26,16 @@
 
   <header class="navbar">
     <div class="nav-inner">
-      <a href="index.html" class="nav-logo" aria-label="Privatiq, retour à l'accueil">
-        <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        Privatiq
-      </a>
+      <a href="index.html" class="wordmark" aria-label="Privatiq, retour à l'accueil">Privatiq</a>
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="approche.html">Approche</a>
         <a href="services.html" aria-current="page">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html">Ressources</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Audit gratuit</a>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Demander un diagnostic</a>
       <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
         <span></span><span></span><span></span>
       </button>
@@ -44,10 +43,11 @@
     <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
         <a href="approche.html">Approche</a>
         <a href="services.html" aria-current="page">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html">Solutions</a>
         <a href="ressources.html">Ressources</a>
         <a href="contact.html">Contact</a>
-        <a href="contact.html" class="btn btn-primary">Demander un audit gratuit</a>
+        <a href="contact.html" class="btn btn-primary">Demander un diagnostic</a>
     </nav>
   </header>
 
@@ -55,139 +55,120 @@
 
     <section class="page-hero">
       <div class="container">
-        <span class="eyebrow">Ce que nous proposons</span>
-        <h1>Nos services</h1>
-        <p>Un accompagnement complet, de l'audit initial jusqu'à votre autonomie. Chaque prestation s'adapte à votre taille, à vos contraintes et à votre rythme.</p>
+        <span class="eyebrow">Ce que nous faisons</span>
+        <h1>Diagnostic, migration, hébergement, <span class="hl ul">suivi.</span></h1>
+        <p>Un accompagnement complet, de la première question jusqu'au quotidien. Un seul interlocuteur, des prix affichés, et des outils open source que vous pouvez reprendre à tout moment.</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
 
-        <!-- Service 1 : Audit -->
-        <div class="service-block split" id="audit">
+        <!-- 1. Diagnostic -->
+        <div class="service-block split" id="diagnostic">
           <div class="reveal">
-            <span class="service-tag"><span class="card-icon sm"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span> Service 01</span>
-            <h2>Audit &amp; conseil</h2>
+            <p class="service-tag"><span class="badge-num">1</span> La porte d'entrée</p>
+            <h2>Diagnostic</h2>
             <div class="prose-sm">
-              <p>Avant toute migration, il faut savoir précisément d'où l'on part. Notre audit cartographie vos outils et vos flux de données, identifie les risques de conformité et les dépendances critiques.</p>
-              <p>Le rapport remis est un document opérationnel : il vous permet de prioriser, de budgéter et de planifier la transition en connaissance de cause, même si vous la menez sans nous.</p>
+              <p>Avant de changer quoi que ce soit, nous cartographions où sont vos données et qui y accède : messagerie, fichiers, logiciels métier, sauvegardes, comptes partagés.</p>
+              <p>Vous repartez avec un rapport clair, les risques identifiés et un devis précis pour la suite. Le rapport vous appartient, même si vous décidez de ne pas aller plus loin avec nous.</p>
             </div>
-            <div class="mini-grid">
-              <div class="mini"><h4>Inventaire complet</h4><p>Tous les services cloud utilisés et les données qu'ils hébergent.</p></div>
-              <div class="mini"><h4>Analyse RGPD</h4><p>Transferts hors UE, sous-traitants, points de non-conformité.</p></div>
-              <div class="mini"><h4>Analyse des coûts</h4><p>Coût actuel des abonnements et projection après migration.</p></div>
-              <div class="mini"><h4>Feuille de route</h4><p>Plan priorisé avec calendrier et ressources estimées.</p></div>
-            </div>
+            <p class="price-pill"><b>1 300 €</b> HT · 2 jours</p>
           </div>
           <div class="reveal">
             <div class="panel">
-              <p class="panel-title">Livrables</p>
+              <p class="panel-title">Ce que vous recevez</p>
               <div class="panel-rows">
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Rapport d'audit détaillé (PDF)</div>
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg> Cartographie des dépendances</div>
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Feuille de route avec jalons</div>
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 6.5A7 7 0 1 0 18.5 17.5"/><path d="M4 10h10M4 14h10"/></svg> Estimation budgétaire complète</div>
-                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Réunion de restitution</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg> Cartographie de vos données et de leurs accès</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg> Risques : Cloud Act, RGPD, sauvegardes, comptes</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 6.5A7 7 0 1 0 18.5 17.5"/><path d="M4 10h10M4 14h10"/></svg> Coût actuel de vos abonnements</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg> Plan de migration et calendrier</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Devis définitif, ligne par ligne</div>
               </div>
-              <a href="contact.html?sujet=audit" class="btn btn-primary btn-block" style="margin-top:1.5rem">Demander un audit <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+              <a href="contact.html?sujet=diagnostic" class="btn btn-primary btn-block" style="margin-top:1.5rem">Demander un diagnostic <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
           </div>
         </div>
 
-        <!-- Service 2 : Migration -->
+        <!-- 2. Migration -->
         <div class="service-block split reverse" id="migration">
           <div class="reveal">
             <div class="panel">
-              <p class="panel-title">Ce que nous déployons</p>
+              <p class="panel-title">Ce que nous migrons</p>
               <div class="panel-rows">
-                <div class="panel-row"><span class="solution-logo">NC</span> Nextcloud <span class="tag">Fichiers &amp; agenda</span></div>
-                <div class="panel-row"><span class="solution-logo">MC</span> Mailcow <span class="tag">Messagerie</span></div>
-                <div class="panel-row"><span class="solution-logo">VW</span> Vaultwarden <span class="tag">Mots de passe</span></div>
-                <div class="panel-row"><span class="solution-logo">MM</span> Mattermost <span class="tag">Messagerie d'équipe</span></div>
+                <div class="panel-row"><span class="solution-logo">MC</span> Messagerie <span class="tag">Mailcow</span></div>
+                <div class="panel-row"><span class="solution-logo">NC</span> Fichiers, agendas, contacts <span class="tag">Nextcloud</span></div>
+                <div class="panel-row"><span class="solution-logo">VW</span> Mots de passe <span class="tag">Vaultwarden</span></div>
+                <div class="panel-row"><span class="solution-logo">JM</span> Visioconférence <span class="tag">Jitsi Meet</span></div>
               </div>
-              <a href="solutions.html" class="btn btn-secondary btn-block" style="margin-top:1.5rem">Voir tout le catalogue</a>
+              <a href="solutions.html" class="btn btn-secondary btn-block" style="margin-top:1.5rem">Voir toutes les solutions</a>
             </div>
           </div>
           <div class="reveal">
-            <span class="service-tag green"><span class="card-icon sm green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg></span> Service 02</span>
-            <h2>Migration &amp; déploiement</h2>
+            <p class="service-tag"><span class="badge-num">2</span> Passer à l'open source</p>
+            <h2>Migration</h2>
             <div class="prose-sm">
-              <p>C'est l'étape la plus délicate, et celle où l'expérience fait la différence. Chaque déploiement suit une méthode qui garantit la continuité de service et l'intégrité de vos données.</p>
-              <p>Nous configurons chaque solution selon les recommandations de l'ANSSI : chiffrement des échanges, authentification forte, sauvegardes automatisées hors site et durcissement des serveurs.</p>
+              <p>Nous remplaçons vos outils propriétaires par des équivalents open source éprouvés, et nous reprenons l'existant : mails, fichiers, agendas, contacts.</p>
+              <p>Les nouveaux outils tournent en parallèle des anciens jusqu'à la bascule. Vos équipes sont prises en main avec des ateliers courts et un guide simple par outil.</p>
             </div>
-            <ul class="checklist plain">
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Reprise des mails, fichiers, agendas et contacts sans perte</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Nouveaux systèmes en parallèle des anciens jusqu'à la bascule</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> TLS, pare-feu, double authentification</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Sauvegardes chiffrées avec politique de rétention</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Documentation d'architecture remise à la fin</li>
+            <ul class="checklist" style="margin-top:1.5rem">
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Reprise des données sans perte</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Bascule planifiée, sans interruption</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Prise en main des équipes incluse</li>
             </ul>
+            <p class="price-pill"><b>650 €</b> HT par jour · environ 7 jours pour un client moyen</p>
           </div>
         </div>
 
-        <!-- Service 3 : Formation -->
-        <div class="service-block split" id="formation">
+        <!-- 3. Hébergement -->
+        <div class="service-block split" id="hebergement">
           <div class="reveal">
-            <span class="service-tag blue"><span class="card-icon sm blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></span> Service 03</span>
-            <h2>Formation des équipes</h2>
+            <p class="service-tag"><span class="badge-num">3</span> En France</p>
+            <h2>Hébergement</h2>
             <div class="prose-sm">
-              <p>Une migration ne réussit que si les utilisateurs adoptent les nouveaux outils. Nos formations accompagnent le changement et rendent vos équipes autonomes rapidement.</p>
-              <p>Contenu et format sont adaptés à chaque profil, des utilisateurs métier aux administrateurs, avec des supports de référence réutilisables au quotidien.</p>
+              <p>Vos outils sont hébergés sur notre serveur dédié loué chez OVHcloud, en France. Chaque client dispose de son propre espace isolé : vos données ne côtoient jamais celles d'un autre.</p>
+              <p>Vous choisissez les ressources dont vous avez besoin, en machines S, M ou L, et vous payez exactement ce que vous utilisez.</p>
             </div>
-            <div class="mini-grid">
-              <div class="mini"><h4 style="color:var(--blue)">Utilisateurs</h4><p>Messagerie, partage de fichiers, agenda partagé, visio.</p></div>
-              <div class="mini"><h4 style="color:var(--blue)">Administrateurs</h4><p>Comptes, droits, mises à jour, sauvegardes et restauration.</p></div>
-              <div class="mini"><h4 style="color:var(--blue)">Bonnes pratiques</h4><p>Mots de passe, hameçonnage, partage sécurisé.</p></div>
-              <div class="mini"><h4 style="color:var(--blue)">Supports fournis</h4><p>Guides illustrés, fiches mémo, FAQ interne.</p></div>
-            </div>
+            <p class="price-pill">dès <b>100 €</b> HT / mois + 5 € par utilisateur</p>
           </div>
           <div class="reveal">
             <div class="panel">
-              <p class="panel-title">Formats proposés</p>
+              <p class="panel-title">Notre infrastructure</p>
               <div class="panel-rows">
-                <div class="panel-row stack"><strong><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg> Ateliers pratiques</strong><p>En présentiel ou en visio, sur des cas réels tirés de votre activité.</p></div>
-                <div class="panel-row stack"><strong><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg> Documentation sur mesure</strong><p>Procédures rédigées pour votre configuration, à vos couleurs.</p></div>
-                <div class="panel-row stack"><strong><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Suivi après la formation</strong><p>Un canal de questions dédié pendant 30 jours.</p></div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="8" rx="2"/><rect x="2" y="13" width="20" height="8" rx="2"/><line x1="6" y1="7" x2="6.01" y2="7"/><line x1="6" y1="17" x2="6.01" y2="17"/></svg> Serveur dédié loué chez OVHcloud</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg> Espace isolé par client</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Tunnel chiffré</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/></svg> Pare-feu géré</div>
+                <div class="panel-row"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg> Sauvegardes en France</div>
               </div>
+              <a href="tarifs.html#calculateur" class="btn btn-primary btn-block" style="margin-top:1.5rem">Calculer mon prix <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
             </div>
           </div>
         </div>
 
-        <!-- Service 4 : Support -->
-        <div class="service-block split reverse" id="support">
+        <!-- 4. Maintenance & suivi -->
+        <div class="service-block split reverse" id="suivi">
           <div class="reveal">
             <div class="panel">
-              <p class="panel-title">Niveaux de support</p>
-              <div class="tiers">
-                <div class="tier">
-                  <div class="tier-head"><h4>Essentiel</h4><span class="tag muted">Supervision</span></div>
-                  <p>Surveillance automatisée, mises à jour de sécurité et alertes en cas d'anomalie.</p>
-                </div>
-                <div class="tier featured">
-                  <div class="tier-head"><h4>Pro</h4><span class="tag">Le plus choisi</span></div>
-                  <p>Essentiel, plus une assistance par ticket avec prise en charge sous 24 h ouvrées.</p>
-                </div>
-                <div class="tier">
-                  <div class="tier-head"><h4>Premium</h4><span class="tag green">Infogérance</span></div>
-                  <p>Administration complète, interlocuteur dédié, intervention sous 4 h ouvrées.</p>
-                </div>
+              <p class="panel-title">Inclus dans l'abonnement</p>
+              <div class="panel-rows">
+                <div class="panel-row stack"><strong><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg> Sauvegardes</strong><p>Quotidiennes, conservées en France, et testées par restauration.</p></div>
+                <div class="panel-row stack"><strong><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg> Mises à jour</strong><p>Correctifs de sécurité appliqués rapidement, sans action de votre part.</p></div>
+                <div class="panel-row stack"><strong><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg> Contrôle</strong><p>Supervision continue, alertes, et un point régulier sur qui accède à quoi.</p></div>
               </div>
             </div>
           </div>
           <div class="reveal">
-            <span class="service-tag orange"><span class="card-icon sm orange"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span> Service 04</span>
-            <h2>Support &amp; maintenance</h2>
+            <p class="service-tag"><span class="badge-num">4</span> Au quotidien</p>
+            <h2>Maintenance et suivi</h2>
             <div class="prose-sm">
-              <p>Une infrastructure auto-hébergée demande un suivi régulier pour rester sûre et performante. Notre support la maintient à jour, supervisée et opérationnelle.</p>
-              <p>À long terme, l'objectif reste votre autonomie : le support inclut un transfert progressif de compétences vers vos équipes, à votre rythme.</p>
+              <p>Une fois la migration faite, nous restons là. Sauvegardes, mises à jour et contrôle des accès sont assurés pour vous : c'est précisément le temps et les compétences qui manquent dans la plupart des PME.</p>
+              <p>Et parce que tout est open source, vous n'êtes jamais prisonnier : vos données restent exportables à tout moment, dans des formats ouverts.</p>
             </div>
-            <ul class="checklist plain">
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Supervision continue avec alertes automatiques</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Correctifs de sécurité appliqués sous 48 h</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Tests de restauration des sauvegardes</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Rapport mensuel d'activité et de sécurité</li>
-              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Transfert de compétences progressif</li>
+            <ul class="checklist" style="margin-top:1.5rem">
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Un interlocuteur qui connaît votre installation</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Engagement de 12 mois, prix affichés</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Réversibilité garantie</li>
             </ul>
           </div>
         </div>
@@ -195,48 +176,40 @@
       </div>
     </section>
 
-    <!-- ═══════════ PROCESSUS ═══════════ -->
-    <section class="section section-alt">
+    <!-- ═══════════ EXPERTISE ═══════════ -->
+    <section class="section section-alt section-rule">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Comment ça se passe</span>
-          <h2>Quatre étapes, un seul interlocuteur</h2>
-          <p>Une progression claire, du premier échange à votre autonomie complète.</p>
+        <div class="section-header">
+          <span class="eyebrow">Notre expertise</span>
+          <h2>La sécurité au cœur du métier.</h2>
         </div>
-        <div class="process stagger">
-          <div class="process-step">
-            <div class="process-num">1</div>
-            <h3>Diagnostic</h3>
-            <p>Audit de l'existant, des dépendances et des risques, comparaison des coûts actuels et cibles.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-num">2</div>
-            <h3>Planification</h3>
-            <p>Feuille de route co-construite et calendrier compatible avec vos contraintes.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-num">3</div>
-            <h3>Déploiement</h3>
-            <p>Installation sécurisée, reprise des données, tests puis bascule accompagnée.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-num">4</div>
-            <h3>Formation &amp; suivi</h3>
-            <p>Équipes formées, documentation remise, maintenance jusqu'à votre pleine autonomie.</p>
-          </div>
+        <div class="grid-3 stagger">
+          <article class="card static">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+            <h3>Cybersécurité</h3>
+            <p>Durcissement des serveurs, gestion des accès, chiffrement, sauvegardes : la sécurité est pensée dès la conception, pas ajoutée après.</p>
+          </article>
+          <article class="card static">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M5 16v-4h14v4M12 12V8"/></svg></div>
+            <h3>Réseau</h3>
+            <p>Tunnels chiffrés, pare-feu, segmentation : chaque client dispose d'un espace isolé et d'accès maîtrisés.</p>
+          </article>
+          <article class="card static">
+            <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+            <h3>ISO 27001</h3>
+            <p>Des méthodes inspirées de la norme de référence en sécurité de l'information, portées par un fondateur certifié ISO 27001 Lead Implementer.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="section">
+    <section class="section section-rule closing">
       <div class="container">
-        <div class="cta-banner reveal">
-          <h2>Quel service correspond à vos besoins ?</h2>
-          <p>Décrivez-nous votre situation : nous vous proposons la combinaison la plus adaptée, avec un devis clair.</p>
-          <div class="actions">
-            <a href="contact.html?sujet=devis" class="btn btn-primary btn-lg">Demander un devis <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-            <a href="solutions.html" class="btn btn-secondary btn-lg">Nos solutions</a>
-          </div>
+        <h2 class="reveal">Par où <span class="hl ul">commencer ?</span></h2>
+        <p class="reveal">Par le diagnostic. En deux jours, vous savez où vous en êtes, et ce que coûterait la suite.</p>
+        <div class="actions">
+          <a href="contact.html?sujet=diagnostic" class="btn btn-primary btn-lg">Demander un diagnostic <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="tarifs.html" class="btn btn-secondary btn-lg">Voir les tarifs</a>
         </div>
       </div>
     </section>
@@ -246,11 +219,9 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="nav-logo">
-            <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            Privatiq
-          </a>
-          <p>Nous aidons les entreprises à reprendre le contrôle de leurs données avec des solutions open source auto-hébergées en France.</p>
+          <a href="index.html" class="wordmark">Privatiq</a>
+          <p class="tagline">Vos données. Votre <span class="hl">maîtrise.</span></p>
+          <p>Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.</p>
           <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
         </div>
         <div class="footer-col">
@@ -266,17 +237,18 @@
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html#audit">Audit &amp; conseil</a></li>
-            <li><a href="services.html#migration">Migration &amp; déploiement</a></li>
-            <li><a href="services.html#formation">Formation</a></li>
-            <li><a href="services.html#support">Support &amp; maintenance</a></li>
+            <li><a href="services.html#diagnostic">Diagnostic</a></li>
+            <li><a href="services.html#migration">Migration</a></li>
+            <li><a href="services.html#hebergement">Hébergement</a></li>
+            <li><a href="services.html#suivi">Maintenance &amp; suivi</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; calculateur</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
           <ul>
             <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
-            <li><a href="contact.html?sujet=audit">Demander un audit</a></li>
+            <li><a href="contact.html?sujet=diagnostic">Demander un diagnostic</a></li>
             <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
             <li><a href="contact.html#faq">Questions fréquentes</a></li>
           </ul>

@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tarifs et calculateur — Privatiq</title>
+  <meta name="description" content="Tarifs Privatiq : 50 € de base + 3 € par vCPU + 8 € par Go de RAM + 0,12 € par Go de stockage + 5 € par utilisateur. Calculez votre abonnement en ligne, ligne par ligne." />
+  <link rel="canonical" href="https://privatiq.fr/tarifs.html" />
+  <meta name="theme-color" content="#F2EDE4" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Privatiq" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Tarifs et calculateur — Privatiq" />
+  <meta property="og:description" content="Tarifs Privatiq : 50 € de base + 3 € par vCPU + 8 € par Go de RAM + 0,12 € par Go de stockage + 5 € par utilisateur. Calculez votre abonnement en ligne, ligne par ligne." />
+  <meta property="og:url" content="https://privatiq.fr/tarifs.html" />
+  <meta property="og:image" content="https://privatiq.fr/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="wordmark" aria-label="Privatiq, retour à l'accueil">Privatiq</a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="approche.html">Approche</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html" aria-current="page">Tarifs</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="ressources.html">Ressources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Demander un diagnostic</a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
+        <a href="approche.html">Approche</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html" aria-current="page">Tarifs</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="ressources.html">Ressources</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary">Demander un diagnostic</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Tarifs</span>
+        <h1>Vous payez ce que vous <span class="hl ul">utilisez.</span></h1>
+        <p>Un prix lisible, calculé ligne par ligne : des ressources, des utilisateurs, et rien de caché. Sécurité, supervision, sauvegardes et maintenance sont incluses.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════ FORMULE ═══════════ -->
+    <section class="section">
+      <div class="container">
+        <p class="formula reveal">50 € de base + 3 € par vCPU + 8 € par Go de RAM + 0,12 € par Go de stockage + 5 € par utilisateur.</p>
+        <div class="tiers stagger">
+          <div class="tier-box"><div>
+            <p class="tier-size">S</p>
+            <span class="tier-price hl">100 €</span>
+            <p class="per">par mois</p>
+            <p class="spec">(2 vCPU · 4 Go · 100 Go)</p>
+          </div></div>
+          <div class="tier-box"><div>
+            <p class="tier-size">M</p>
+            <span class="tier-price hl">150 €</span>
+            <p class="per">par mois</p>
+            <p class="spec">(4 vCPU · 8 Go · 200 Go)</p>
+          </div></div>
+          <div class="tier-box"><div>
+            <p class="tier-size">L</p>
+            <span class="tier-price hl">250 €</span>
+            <p class="per">par mois</p>
+            <p class="spec">(8 vCPU · 16 Go · 400 Go)</p>
+          </div></div>
+        </div>
+        <div class="pricing-foot reveal">
+          <p><strong>Client moyen :</strong> une machine S + une machine M + 10 utilisateurs × 5 € = <strong>300 € par mois</strong> HT.</p>
+          <p class="small" style="color:var(--muted)">Une machine S suffit en général pour la messagerie ; une machine M pour les fichiers et l'édition collaborative.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ CALCULATEUR ═══════════ -->
+    <section class="section section-alt section-rule" id="calculateur">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Calculateur</span>
+          <h2>Votre prix, <span class="hl">en clair.</span></h2>
+          <p>Choisissez vos machines virtuelles et votre nombre d'utilisateurs. Le calcul s'affiche ligne par ligne.</p>
+        </div>
+
+        <div class="calc">
+          <div>
+            <h3 class="step-title">1. Vos machines virtuelles</h3>
+            <div id="vms"></div>
+            <button class="chip-btn" id="addVm" type="button" style="margin-top:1rem">+ Ajouter une machine</button>
+
+            <h3 class="step-title" style="margin-top:2.5rem">2. Vos utilisateurs et votre migration</h3>
+            <div class="calc-fields two">
+              <div>
+                <label for="users">Nombre d'utilisateurs</label>
+                <input id="users" type="number" min="0" step="1" value="10" inputmode="numeric" />
+                <div class="unit">5 € par utilisateur et par mois</div>
+              </div>
+              <div>
+                <label for="days">Jours de migration estimés</label>
+                <input id="days" type="number" min="0" step="0.5" value="7" inputmode="decimal" />
+                <div class="unit">650 € par jour, ajusté après le diagnostic</div>
+              </div>
+            </div>
+            <div style="margin-top:1rem">
+              <label class="toggle"><input type="checkbox" id="diag" checked /> Diagnostic (2 jours) : 1 300 €</label>
+              <label class="toggle"><input type="checkbox" id="setup" checked /> Mise en place (1 jour) : 650 €</label>
+            </div>
+          </div>
+
+          <aside class="calc-result" aria-live="polite">
+            <div class="panel">
+              <div class="calc-block">
+                <p class="panel-title" style="margin:0">Votre abonnement</p>
+                <p class="calc-total"><span class="hl" id="total">0</span><small> € / mois HT</small></p>
+                <p class="small">Sécurité, supervision, sauvegardes et maintenance incluses.</p>
+                <table class="calc-table" id="detail"></table>
+              </div>
+              <div class="calc-block">
+                <p class="panel-title" style="margin:0">Forfaits uniques</p>
+                <table class="calc-table" id="oneoff"></table>
+              </div>
+              <div class="calc-block">
+                <p class="panel-title" style="margin:0">Première année</p>
+                <table class="calc-table"><tr class="total"><td>Abonnement × 12 + forfaits</td><td id="year1">0 €</td></tr></table>
+              </div>
+              <div class="actions calc-actions" style="margin-top:1.5rem">
+                <a href="contact.html?sujet=devis" class="btn btn-primary" id="quote">Recevoir ce devis <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                <button class="btn btn-secondary" id="print" type="button">Imprimer / PDF</button>
+              </div>
+              <p class="note">Estimation indicative HT. Le devis définitif est établi après le diagnostic. <button class="chip-btn remove" id="reset" type="button" style="padding:0">Remettre à zéro</button></p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ FORFAITS & INCLUS ═══════════ -->
+    <section class="section section-rule">
+      <div class="container">
+        <div class="split align-start">
+          <div class="reveal">
+            <span class="eyebrow">Forfaits uniques</span>
+            <h2 style="margin-bottom:2rem">Pour démarrer.</h2>
+            <table class="price-table">
+              <thead><tr><th>Prestation</th><th>Prix HT</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Diagnostic</strong> · 2 jours<br><span class="small" style="color:var(--muted)">Cartographie de vos données et de leurs accès, rapport et devis.</span></td><td>1 300 €</td></tr>
+                <tr><td><strong>Mise en place</strong> · 1 jour<br><span class="small" style="color:var(--muted)">Création de votre espace isolé, sécurisation, sauvegardes.</span></td><td>650 €</td></tr>
+                <tr><td><strong>Migration</strong> · au jour<br><span class="small" style="color:var(--muted)">Reprise de vos mails, fichiers et outils. Environ 7 jours pour un client moyen.</span></td><td>650 € / jour</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="reveal">
+            <span class="eyebrow">Inclus dans l'abonnement</span>
+            <h2 style="margin-bottom:2rem">Tout le reste.</h2>
+            <ul class="checklist">
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Hébergement sur serveur dédié OVHcloud, en France</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Espace isolé pour chaque client</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Tunnel chiffré et pare-feu géré</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Sauvegardes quotidiennes, conservées en France</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Mises à jour de sécurité et supervision</li>
+              <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Un interlocuteur qui connaît votre installation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ REPÈRES ═══════════ -->
+    <section class="section section-alt section-rule">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Repères</span>
+          <h2>Comment se situe ce prix ?</h2>
+        </div>
+        <div class="table-wrap reveal">
+          <table class="compare">
+            <thead><tr><th scope="col">Offre</th><th scope="col">Prix indicatif</th><th scope="col">Ce que vous obtenez</th></tr></thead>
+            <tbody>
+              <tr><td>VPS nu</td><td>~ 7 € / mois</td><td class="mid">Un serveur, à installer, sécuriser et maintenir vous-même</td></tr>
+              <tr><td>Serveur managé</td><td>100 à 400 € / mois</td><td class="mid">Le serveur est maintenu, pas vos outils ni vos données</td></tr>
+              <tr><td>Cloud SecNumCloud</td><td>300 à 500 € / mois</td><td class="yes">Très haut niveau de sécurité, pensé pour les grands comptes</td></tr>
+              <tr><td>Suite Microsoft / Google</td><td>Par utilisateur, révisé par l'éditeur</td><td class="no">Simple, mais soumise au Cloud Act</td></tr>
+              <tr><td><strong>Privatiq</strong></td><td><strong>Dès 100 € + 5 € / utilisateur</strong></td><td class="yes">Open source en France, avec diagnostic, migration et suivi</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">Conditions : prix hors taxes, engagement de 12 mois, indexation annuelle. Vos données restent exportables à tout moment dans des formats ouverts.</p>
+      </div>
+    </section>
+
+    <section class="section section-rule closing">
+      <div class="container">
+        <h2 class="reveal">Le diagnostic est la <span class="hl ul">porte d'entrée.</span></h2>
+        <p class="reveal">Deux jours pour savoir où sont vos données, qui y accède, et ce que coûterait une migration. Vous gardez le rapport, quelle que soit la suite.</p>
+        <div class="actions">
+          <a href="contact.html?sujet=diagnostic" class="btn btn-primary btn-lg">Demander un diagnostic <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="services.html" class="btn btn-secondary btn-lg">Nos services</a>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/calculateur.js" defer></script>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="wordmark">Privatiq</a>
+          <p class="tagline">Vos données. Votre <span class="hl">maîtrise.</span></p>
+          <p>Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.</p>
+          <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="approche.html">Notre approche</a></li>
+            <li><a href="services.html">Nos services</a></li>
+            <li><a href="solutions.html">Solutions open source</a></li>
+            <li><a href="ressources.html">Ressources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#diagnostic">Diagnostic</a></li>
+            <li><a href="services.html#migration">Migration</a></li>
+            <li><a href="services.html#hebergement">Hébergement</a></li>
+            <li><a href="services.html#suivi">Maintenance &amp; suivi</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; calculateur</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
+            <li><a href="contact.html?sujet=diagnostic">Demander un diagnostic</a></li>
+            <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
+            <li><a href="contact.html#faq">Questions fréquentes</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Privatiq. Tous droits réservés.</p>
+        <nav aria-label="Liens légaux">
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+          <a href="sitemap.xml">Plan du site</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

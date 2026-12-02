@@ -6,7 +6,7 @@
   <title>Solutions open source — Privatiq</title>
   <meta name="description" content="Nextcloud, Mailcow, Vaultwarden, Jitsi Meet, Mattermost, Gitea, Proxmox VE, OPNsense : les alternatives open source que Privatiq déploie et maintient pour les entreprises." />
   <link rel="canonical" href="https://privatiq.fr/solutions.html" />
-  <meta name="theme-color" content="#0b0f14" />
+  <meta name="theme-color" content="#F2EDE4" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Privatiq" />
   <meta property="og:locale" content="fr_FR" />
@@ -16,6 +16,7 @@
   <meta property="og:image" content="https://privatiq.fr/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="css/style.css" />
   <script>document.documentElement.classList.add('js');</script>
@@ -25,18 +26,16 @@
 
   <header class="navbar">
     <div class="nav-inner">
-      <a href="index.html" class="nav-logo" aria-label="Privatiq, retour à l'accueil">
-        <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-        Privatiq
-      </a>
+      <a href="index.html" class="wordmark" aria-label="Privatiq, retour à l'accueil">Privatiq</a>
       <nav class="nav-links" aria-label="Navigation principale">
         <a href="approche.html">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html" aria-current="page">Solutions</a>
         <a href="ressources.html">Ressources</a>
         <a href="contact.html">Contact</a>
       </nav>
-      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Audit gratuit</a>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Demander un diagnostic</a>
       <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
         <span></span><span></span><span></span>
       </button>
@@ -44,10 +43,11 @@
     <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
         <a href="approche.html">Approche</a>
         <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
         <a href="solutions.html" aria-current="page">Solutions</a>
         <a href="ressources.html">Ressources</a>
         <a href="contact.html">Contact</a>
-        <a href="contact.html" class="btn btn-primary">Demander un audit gratuit</a>
+        <a href="contact.html" class="btn btn-primary">Demander un diagnostic</a>
     </nav>
   </header>
 
@@ -56,27 +56,28 @@
     <section class="page-hero">
       <div class="container">
         <span class="eyebrow">100 % open source</span>
-        <h1>Solutions open source</h1>
-        <p>Nous sélectionnons, déployons et maintenons des alternatives libres pour chaque besoin de votre entreprise. Des logiciels éprouvés, auditables et sans enfermement.</p>
+        <h1>Des outils <span class="hl ul">ouverts.</span></h1>
+        <p>Nous sélectionnons, installons et maintenons des logiciels libres éprouvés pour chaque besoin de votre entreprise. Auditables, réversibles, et hébergés en France.</p>
       </div>
     </section>
 
-    <section class="section" style="padding-bottom:3rem">
+    <section class="section" style="padding:4rem 0">
       <div class="container">
-        <div class="grid-3 stagger">
-          <div class="card mini-stat"><b class="gradient-text">8</b><p>solutions sélectionnées et maintenues</p></div>
-          <div class="card mini-stat"><b class="gradient-text">100 %</b><p>de logiciels à code source ouvert</p></div>
-          <div class="card mini-stat"><b class="gradient-text">0 €</b><p>de licence par utilisateur</p></div>
+        <div class="facts stagger">
+          <div class="fact"><span class="fact-num hl">8</span><p>solutions sélectionnées, installées et maintenues par nos soins.</p></div>
+          <div class="fact"><span class="fact-num hl">100 %</span><p>de logiciels à code source ouvert et auditable.</p></div>
+          <div class="fact"><span class="fact-num hl">1</span><p>espace isolé par client, sur notre serveur en France.</p></div>
+          <div class="fact"><span class="fact-num hl">0</span><p>format propriétaire : vos données restent exportables.</p></div>
         </div>
       </div>
     </section>
 
     <!-- ═══════════ CATALOGUE ═══════════ -->
-    <section class="section section-alt">
+    <section class="section section-alt section-rule">
       <div class="container">
         <div class="section-header reveal">
           <span class="eyebrow">Notre catalogue</span>
-          <h2>Les solutions que nous déployons</h2>
+          <h2>Les solutions que nous déployons.</h2>
           <p>Chaque logiciel est évalué sur sa sécurité, sa maturité, la vitalité de sa communauté et sa facilité d'administration.</p>
         </div>
 
@@ -91,7 +92,7 @@
         <div class="solutions-grid stagger">
 
           <article class="card solution-card" id="nextcloud" data-category="collab">
-            <div class="solution-head"><div class="solution-logo">NC</div><span class="tag green">Utilisé chez nous</span></div>
+            <div class="solution-head"><div class="solution-logo">NC</div><span class="tag fill">Le plus demandé</span></div>
             <h3>Nextcloud</h3>
             <div class="replaces"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Remplace <strong>Google Drive, OneDrive, Dropbox</strong></div>
             <p>Suite collaborative : stockage et partage de fichiers, agendas, contacts, édition de documents en ligne et visio intégrée.</p>
@@ -104,7 +105,7 @@
           </article>
 
           <article class="card solution-card" id="mailcow" data-category="comm">
-            <div class="solution-head"><div class="solution-logo">MC</div><span class="tag green">Utilisé chez nous</span></div>
+            <div class="solution-head"><div class="solution-logo">MC</div><span class="tag fill">Le plus demandé</span></div>
             <h3>Mailcow</h3>
             <div class="replaces"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Remplace <strong>Gmail, Exchange Online</strong></div>
             <p>Serveur de messagerie complet : webmail, gestion multi-domaines, antispam et antivirus, signatures DKIM et politique DMARC.</p>
@@ -169,10 +170,10 @@
           </article>
 
           <article class="card solution-card" id="proxmox" data-category="infra">
-            <div class="solution-head"><div class="solution-logo">PX</div><span class="tag green">Utilisé chez nous</span></div>
+            <div class="solution-head"><div class="solution-logo">PX</div><span class="tag">Notre socle</span></div>
             <h3>Proxmox VE</h3>
             <div class="replaces"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Remplace <strong>VMware vSphere, VMs AWS / Azure</strong></div>
-            <p>Plateforme de virtualisation : machines virtuelles et conteneurs gérés depuis une interface web unique, sur votre matériel.</p>
+            <p>La plateforme de virtualisation sur laquelle repose notre serveur : chaque client y dispose de ses propres machines, isolées des autres.</p>
             <ul class="feature-list">
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Hyperviseur KVM et conteneurs LXC</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Cluster, haute disponibilité, instantanés</li>
@@ -182,10 +183,10 @@
           </article>
 
           <article class="card solution-card" id="opnsense" data-category="infra">
-            <div class="solution-head"><div class="solution-logo">OS</div><span class="tag green">Utilisé chez nous</span></div>
+            <div class="solution-head"><div class="solution-logo">OS</div><span class="tag">Notre socle</span></div>
             <h3>OPNsense</h3>
             <div class="replaces"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg> Remplace <strong>Fortinet, Cisco, Meraki</strong></div>
-            <p>Pare-feu et routeur professionnel basé sur FreeBSD : filtrage, VPN, détection d'intrusion et contrôle complet du trafic.</p>
+            <p>Le pare-feu géré qui protège notre infrastructure : filtrage, tunnels chiffrés, détection d'intrusion et contrôle complet du trafic.</p>
             <ul class="feature-list">
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> VPN IPsec, OpenVPN et WireGuard</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Détection d'intrusion (Suricata)</li>
@@ -198,66 +199,30 @@
       </div>
     </section>
 
-    <!-- ═══════════ AUTO-HÉBERGEMENT ═══════════ -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow">Notre philosophie</span>
-          <h2>L'auto-hébergement, un choix devenu accessible</h2>
-          <p>Héberger ses propres services n'est plus réservé aux grandes DSI. Avec les outils actuels et un bon accompagnement, c'est à la portée de toute organisation.</p>
-        </div>
-        <div class="split align-start">
-          <div class="stagger" style="display:flex;flex-direction:column;gap:1.25rem">
-            <article class="card row">
-              <div class="card-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
-              <div><h3>Localisation choisie</h3><p>Dans vos locaux, chez un hébergeur français ou dans un datacenter certifié : c'est vous qui décidez où sont vos données.</p></div>
-            </article>
-            <article class="card row">
-              <div class="card-icon green"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/></svg></div>
-              <div><h3>Sécurité maîtrisée</h3><p>Règles d'accès, politique de mots de passe, durée de conservation : la sécurité n'est plus une boîte noire imposée.</p></div>
-            </article>
-            <article class="card row">
-              <div class="card-icon blue"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.5 6.5A7 7 0 1 0 18.5 17.5"/><path d="M4 10h10M4 14h10"/></svg></div>
-              <div><h3>Économies durables</h3><p>Une fois le déploiement amorti, le coût par utilisateur baisse nettement par rapport aux abonnements SaaS équivalents.</p></div>
-            </article>
-          </div>
-          <div class="reveal">
-            <div class="panel">
-              <p class="panel-title">Ordre de grandeur des coûts</p>
-              <div class="bars">
-                <div>
-                  <div class="bar-label"><span>Suite bureautique cloud (offre Business)</span><span>10–15 € /util. /mois</span></div>
-                  <div class="bar"><i style="width:85%"></i></div>
-                </div>
-                <div>
-                  <div class="bar-label"><span>Messagerie d'équipe SaaS</span><span>7–9 € /util. /mois</span></div>
-                  <div class="bar"><i style="width:52%"></i></div>
-                </div>
-                <div>
-                  <div class="bar-label"><span>Gestionnaire de mots de passe</span><span>3–8 € /util. /mois</span></div>
-                  <div class="bar"><i style="width:38%"></i></div>
-                </div>
-                <div class="ours">
-                  <div class="bar-label"><span>Équivalent auto-hébergé</span><span>≈ 2–3 € /util. /mois</span></div>
-                  <div class="bar"><i style="width:18%"></i></div>
-                </div>
-              </div>
-              <p class="note">Tarifs publics HT constatés, à titre indicatif. Hébergement amorti sur 50 utilisateurs, hors déploiement initial et support.</p>
-            </div>
-          </div>
-        </div>
+    <!-- ═══════════ SOCLE TECHNIQUE ═══════════ -->
+    <section class="steps-split">
+      <div class="steps-photo" role="img" aria-label="Allée de serveurs dans un datacenter"></div>
+      <div class="steps-content">
+        <span class="eyebrow">Notre socle technique</span>
+        <h2>Où vivent vos outils.</h2>
+        <p style="font-size:1.08rem;margin-bottom:2rem">Toutes les solutions du catalogue sont hébergées sur notre infrastructure, en France. Pas de mutualisation hasardeuse : chaque client a son espace, ses ressources et ses sauvegardes.</p>
+        <ul class="checklist">
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Serveur dédié</strong> loué chez OVHcloud, en France</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Espace isolé par client</strong>, avec ses propres machines virtuelles</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Tunnel chiffré</strong> pour l'administration et les accès sensibles</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Pare-feu géré</strong> et détection d'intrusion</span></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> <span><strong>Sauvegardes en France</strong>, sur un stockage séparé du serveur</span></li>
+        </ul>
       </div>
     </section>
 
-    <section class="section section-alt">
+    <section class="section section-rule closing">
       <div class="container">
-        <div class="cta-banner reveal">
-          <h2>Quelle combinaison pour votre entreprise ?</h2>
-          <p>Chaque organisation a ses besoins. Discutons de votre situation et construisons ensemble la bonne combinaison d'outils.</p>
-          <div class="actions">
-            <a href="contact.html?sujet=migration" class="btn btn-primary btn-lg">Demander un accompagnement <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
-            <a href="services.html" class="btn btn-secondary btn-lg">Nos services</a>
-          </div>
+        <h2 class="reveal">Quels outils pour <span class="hl ul">votre</span> entreprise ?</h2>
+        <p class="reveal">Le diagnostic permet de choisir la bonne combinaison, et de chiffrer précisément la migration.</p>
+        <div class="actions">
+          <a href="contact.html?sujet=diagnostic" class="btn btn-primary btn-lg">Demander un diagnostic <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="tarifs.html#calculateur" class="btn btn-secondary btn-lg">Calculer mon prix</a>
         </div>
       </div>
     </section>
@@ -267,11 +232,9 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <a href="index.html" class="nav-logo">
-            <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
-            Privatiq
-          </a>
-          <p>Nous aidons les entreprises à reprendre le contrôle de leurs données avec des solutions open source auto-hébergées en France.</p>
+          <a href="index.html" class="wordmark">Privatiq</a>
+          <p class="tagline">Vos données. Votre <span class="hl">maîtrise.</span></p>
+          <p>Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.</p>
           <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
         </div>
         <div class="footer-col">
@@ -287,17 +250,18 @@
         <div class="footer-col">
           <h4>Services</h4>
           <ul>
-            <li><a href="services.html#audit">Audit &amp; conseil</a></li>
-            <li><a href="services.html#migration">Migration &amp; déploiement</a></li>
-            <li><a href="services.html#formation">Formation</a></li>
-            <li><a href="services.html#support">Support &amp; maintenance</a></li>
+            <li><a href="services.html#diagnostic">Diagnostic</a></li>
+            <li><a href="services.html#migration">Migration</a></li>
+            <li><a href="services.html#hebergement">Hébergement</a></li>
+            <li><a href="services.html#suivi">Maintenance &amp; suivi</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; calculateur</a></li>
           </ul>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
           <ul>
             <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
-            <li><a href="contact.html?sujet=audit">Demander un audit</a></li>
+            <li><a href="contact.html?sujet=diagnostic">Demander un diagnostic</a></li>
             <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
             <li><a href="contact.html#faq">Questions fréquentes</a></li>
           </ul>

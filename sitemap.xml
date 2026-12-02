@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://privatiq.fr/</loc></url>
-  <url><loc>https://privatiq.fr/approche.html</loc></url>
-  <url><loc>https://privatiq.fr/services.html</loc></url>
-  <url><loc>https://privatiq.fr/tarifs.html</loc></url>
-  <url><loc>https://privatiq.fr/solutions.html</loc></url>
-  <url><loc>https://privatiq.fr/ressources.html</loc></url>
-  <url><loc>https://privatiq.fr/contact.html</loc></url>
-  <url><loc>https://privatiq.fr/article-migration-messagerie.html</loc></url>
-  <url><loc>https://privatiq.fr/article-nextcloud-vs-google-drive.html</loc></url>
-  <url><loc>https://privatiq.fr/article-rgpd-cloud-act.html</loc></url>
-  <url><loc>https://privatiq.fr/mentions-legales.html</loc></url>
+  <url><loc>https://privatiq.fr/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/souverainete-des-donnees.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/alternatives-cloud-americain.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/services.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/tarifs.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/solutions.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/approche.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/ressources.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/contact.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/article-rgpd-cloud-act.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/article-nextcloud-vs-google-drive.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/article-migration-messagerie.html</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://privatiq.fr/mentions-legales.html</loc><lastmod>2026-12-02</lastmod></url>
 </urlset>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; media-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <title>Souveraineté des données : le guide complet pour les PME | Privatiq</title>
+  <meta name="description" content="Définition, différence avec la localisation, Cloud Act, RGPD, Data Act, options et méthode en 6 étapes : le guide de la souveraineté des données pour PME." />
+  <link rel="canonical" href="https://privatiq.fr/souverainete-des-donnees.html" />
+  <meta name="theme-color" content="#F2EDE4" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Privatiq" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Souveraineté des données : le guide complet pour les PME | Privatiq" />
+  <meta property="og:description" content="Définition, différence avec la localisation, Cloud Act, RGPD, Data Act, options et méthode en 6 étapes : le guide de la souveraineté des données pour PME." />
+  <meta property="og:url" content="https://privatiq.fr/souverainete-des-donnees.html" />
+  <meta property="og:image" content="https://privatiq.fr/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-tight-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://privatiq.fr/"},{"@type":"ListItem","position":2,"name":"Ressources","item":"https://privatiq.fr/ressources.html"},{"@type":"ListItem","position":3,"name":"Souveraineté des données : le guide complet pour les TPE et PME","item":"https://privatiq.fr/souverainete-des-donnees.html"}]},{"@type":"Article","headline":"Souveraineté des données : le guide complet pour les TPE et PME","description":"Définition, différence avec la localisation, Cloud Act, RGPD, Data Act, options et méthode en 6 étapes : le guide de la souveraineté des données pour PME.","datePublished":"2026-12-02","dateModified":"2026-12-02","inLanguage":"fr-FR","articleSection":"Guide","image":"https://privatiq.fr/og-image.png","mainEntityOfPage":"https://privatiq.fr/souverainete-des-donnees.html","author":{"@id":"https://privatiq.fr/#org"},"publisher":{"@id":"https://privatiq.fr/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle est la définition de la souveraineté des données ?","acceptedAnswer":{"@type":"Answer","text":"C'est la capacité d'une organisation à garder le contrôle de ses données : savoir où elles sont, qui peut y accéder, quel droit s'y applique, et pouvoir les récupérer ou les déplacer librement."}},{"@type":"Question","name":"Un hébergement en France suffit-il à garantir la souveraineté ?","acceptedAnswer":{"@type":"Answer","text":"Non. Il faut aussi que le fournisseur relève du droit européen. Un datacenter français exploité par un groupe américain reste soumis au Cloud Act."}},{"@type":"Question","name":"Quelles sont les alternatives à Microsoft 365 et Google Workspace ?","acceptedAnswer":{"@type":"Answer","text":"Nextcloud avec un éditeur bureautique en ligne pour les fichiers et documents, Mailcow pour la messagerie, Jitsi Meet pour la visioconférence et Mattermost pour la messagerie d'équipe. Notre comparatif des alternatives au cloud américain les détaille outil par outil."}},{"@type":"Question","name":"Combien coûte une migration pour une PME ?","acceptedAnswer":{"@type":"Answer","text":"Chez Privatiq, un client moyen paie environ 300 € HT par mois d'abonnement, plus des forfaits uniques : 1 300 € pour le diagnostic, 650 € pour la mise en place et 650 € par jour de migration (environ sept jours)."}},{"@type":"Question","name":"Par où commencer ?","acceptedAnswer":{"@type":"Answer","text":"Par un inventaire : listez vos outils, les données qu'ils contiennent et la nationalité de chaque fournisseur. C'est l'objet du diagnostic, qui débouche sur un plan de migration priorisé."}}]}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="wordmark" aria-label="Privatiq, retour à l'accueil">Privatiq</a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="approche.html">Approche</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="ressources.html" aria-current="page">Ressources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Demander un diagnostic</a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
+        <a href="approche.html">Approche</a>
+        <a href="services.html">Services</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="ressources.html" aria-current="page">Ressources</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary">Demander un diagnostic</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / <a href="ressources.html">Ressources</a> / <span>Guide</span></nav>
+        <h1>Souveraineté des données : le guide complet pour les TPE et PME</h1>
+        <div class="meta"><span>Mis à jour le <time datetime="2026-12-02">2 décembre 2026</time></span><span class="dot"></span><span>15 min de lecture</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <article class="container">
+        <div class="prose">
+          <p class="lead-p">Où sont stockés les mails, les devis et les fichiers clients de votre entreprise ? Sous quel droit ? Et pourriez-vous les récupérer demain si votre fournisseur changeait ses prix ou ses conditions ? Ces trois questions résument ce qu'on appelle la <strong>souveraineté des données</strong>. Ce guide explique ce qu'elle recouvre, pourquoi elle concerne aussi les petites entreprises et comment la reprendre en main, étape par étape.</p>
+
+          <nav class="toc" aria-label="Sommaire">
+            <p class="toc-title">Sommaire</p>
+            <ol>
+              <li><a href="#definition">Qu'est-ce que la souveraineté des données ?</a></li>
+              <li><a href="#localisation">Localisation, souveraineté, souveraineté numérique : ne pas confondre</a></li>
+              <li><a href="#pme">Pourquoi c'est aussi un sujet pour une PME</a></li>
+              <li><a href="#cadre">Le cadre juridique : Cloud Act, RGPD, Data Act</a></li>
+              <li><a href="#questions">Les quatre questions à poser à chaque fournisseur</a></li>
+              <li><a href="#options">Les options pour reprendre la main</a></li>
+              <li><a href="#methode">La méthode en six étapes</a></li>
+              <li><a href="#idees-recues">Cinq idées reçues</a></li>
+              <li><a href="#faq">Questions fréquentes</a></li>
+            </ol>
+          </nav>
+
+          <h2 id="definition">Qu'est-ce que la souveraineté des données ?</h2>
+          <p>La souveraineté des données désigne la <strong>capacité d'une organisation à garder le contrôle de ses données</strong> : savoir où elles se trouvent, qui peut y accéder, quel droit s'y applique, et pouvoir les récupérer ou les déplacer quand elle le décide.</p>
+          <p>Concrètement, une entreprise est souveraine sur ses données lorsqu'elle peut répondre « oui » à ces affirmations :</p>
+          <ul>
+            <li>je sais dans quel pays et chez quel prestataire sont hébergées mes données ;</li>
+            <li>aucune autorité étrangère ne peut exiger leur communication sans passer par le droit européen ;</li>
+            <li>je sais qui, chez moi et chez mes prestataires, peut y accéder ;</li>
+            <li>je peux exporter l'intégralité de mes données dans un format ouvert et changer de fournisseur.</li>
+          </ul>
+
+          <h2 id="localisation">Localisation, souveraineté, souveraineté numérique : ne pas confondre</h2>
+          <p>Trois notions sont souvent mélangées :</p>
+          <ul>
+            <li><strong>La localisation (ou résidence) des données</strong> : l'endroit physique où sont les serveurs. C'est une condition nécessaire, mais pas suffisante.</li>
+            <li><strong>La souveraineté des données</strong> : le contrôle effectif, juridique et technique, sur ces données. Elle dépend surtout de la <em>nationalité du fournisseur</em> et des contrats.</li>
+            <li><strong>La souveraineté numérique</strong> : une notion plus large, à l'échelle d'un pays ou d'une organisation, qui désigne la capacité à maîtriser ses outils, ses infrastructures et ses choix technologiques.</li>
+          </ul>
+          <div class="callout"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg><p><strong>À retenir :</strong> des données stockées à Paris par la filiale d'un groupe américain sont <em>localisées</em> en France, mais pas <em>souveraines</em> : le fournisseur reste soumis au droit des États-Unis.</p></div>
+
+          <h2 id="pme">Pourquoi c'est aussi un sujet pour une PME</h2>
+          <p>On associe souvent la souveraineté aux administrations et aux grands groupes. Pourtant, les TPE et PME sont souvent les plus exposées, parce qu'elles ont moins de moyens pour négocier, vérifier ou changer de prestataire.</p>
+          <h3>1. Des coûts qui augmentent sans que vous ayez votre mot à dire</h3>
+          <p>Les suites bureautiques en ligne sont facturées par utilisateur et par mois. Lorsque l'éditeur révise ses prix ou regroupe de nouvelles fonctions dans ses offres, la facture augmente pour toutes les entreprises clientes, sans négociation possible.</p>
+          <h3>2. Une exposition juridique réelle</h3>
+          <p>Les fournisseurs américains sont soumis au <a href="article-rgpd-cloud-act.html">Cloud Act</a>. Pour un cabinet d'avocats, un expert-comptable, un cabinet médical ou un bureau d'études, cela touche directement au secret professionnel et au secret des affaires.</p>
+          <h3>3. Une responsabilité qui reste la vôtre</h3>
+          <p>Au sens du RGPD, c'est l'entreprise qui collecte les données personnelles qui en est responsable, même si un prestataire les héberge. En cas de contrôle ou de fuite, « mon fournisseur s'en occupe » n'est pas une réponse recevable.</p>
+          <h3>4. Une dépendance difficile à défaire</h3>
+          <p>Plus les outils sont intégrés les uns aux autres, plus il devient coûteux d'en sortir. Sans compétences informatiques en interne, beaucoup de PME restent par défaut chez le fournisseur le plus connu.</p>
+
+          <h2 id="cadre">Le cadre juridique : Cloud Act, RGPD, Data Act</h2>
+          <div class="table-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">Texte</th><th scope="col">Ce qu'il prévoit</th><th scope="col">Ce que ça change pour vous</th></tr></thead>
+              <tbody>
+                <tr><td>Cloud Act (États-Unis, 2018)</td><td>Les fournisseurs américains doivent communiquer les données qu'ils contrôlent sur demande des autorités américaines, où qu'elles soient stockées.</td><td class="no">Vos données chez un fournisseur américain y sont exposées, même hébergées en Europe.</td></tr>
+                <tr><td>FISA, section 702 (États-Unis)</td><td>Autorise la surveillance des communications de personnes non américaines via les fournisseurs américains.</td><td class="no">Fondement des arrêts Schrems de la Cour de justice de l'UE.</td></tr>
+                <tr><td>RGPD (UE, 2018)</td><td>Encadre le traitement des données personnelles et leurs transferts hors de l'Union (articles 44 à 49).</td><td class="mid">Vous êtes responsable de vos prestataires ; sanctions jusqu'à 4 % du chiffre d'affaires mondial.</td></tr>
+                <tr><td>Arrêts Schrems I (2015) et II (2020)</td><td>La CJUE invalide successivement le Safe Harbor puis le Privacy Shield.</td><td class="mid">Les accords de transfert vers les États-Unis peuvent tomber du jour au lendemain.</td></tr>
+                <tr><td>Data Privacy Framework (2023)</td><td>Nouveau cadre de transfert UE–États-Unis adopté par la Commission européenne.</td><td class="mid">En vigueur, mais déjà contesté devant la justice européenne.</td></tr>
+                <tr><td>Data Act (UE, applicable depuis 2025)</td><td>Impose notamment aux fournisseurs cloud de faciliter le changement de prestataire.</td><td class="yes">Un levier pour exiger la portabilité de vos données.</td></tr>
+                <tr><td>SecNumCloud (ANSSI)</td><td>Qualification de sécurité qui intègre la protection contre les lois extra-européennes.</td><td class="yes">Le niveau de référence pour les données les plus sensibles.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Pour aller plus loin sur le Cloud Act et le RGPD, lisez notre article dédié : <a href="article-rgpd-cloud-act.html">RGPD et Cloud Act : ce que votre entreprise doit savoir</a>.</p>
+
+          <h2 id="questions">Les quatre questions à poser à chaque fournisseur</h2>
+          <ol>
+            <li><strong>Où sont mes données ?</strong> Dans quel pays, quels datacenters, et où sont les sauvegardes ?</li>
+            <li><strong>Quel droit s'applique ?</strong> Quelle est la nationalité du fournisseur et de sa maison mère ?</li>
+            <li><strong>Qui peut y accéder ?</strong> Le support, des sous-traitants, des autorités étrangères ?</li>
+            <li><strong>Puis-je partir ?</strong> Dans quel format, en combien de temps, à quel coût ?</li>
+          </ol>
+          <p>Si un fournisseur ne sait pas répondre clairement à l'une de ces questions, c'est déjà une réponse.</p>
+
+          <h2 id="options">Les options pour reprendre la main</h2>
+          <p>Il n'existe pas une seule bonne réponse : tout dépend de la sensibilité de vos données, de votre budget et de vos compétences internes. Voici les grandes familles de solutions, de la moins à la plus souveraine.</p>
+          <div class="table-wrap">
+            <table class="compare">
+              <thead><tr><th scope="col">Option</th><th scope="col">Avantages</th><th scope="col">Limites</th></tr></thead>
+              <tbody>
+                <tr><td>Rester chez un fournisseur américain en chiffrant</td><td class="yes">Pas de migration</td><td class="no">Toujours soumis au Cloud Act ; chiffrement côté client réservé aux offres haut de gamme</td></tr>
+                <tr><td>Offres « de confiance » hybrides</td><td class="yes">Technologies américaines opérées en France par une entité française</td><td class="mid">Dépendance technologique maintenue ; pensées pour les grands comptes</td></tr>
+                <tr><td>Cloud français ou européen</td><td class="yes">Droit européen, bon rapport qualité-prix</td><td class="mid">Fournit l'infrastructure : l'installation et l'administration restent à faire</td></tr>
+                <tr><td>Clouds qualifiés SecNumCloud</td><td class="yes">Niveau de sécurité le plus élevé</td><td class="mid">Coût et complexité adaptés aux grandes organisations</td></tr>
+                <tr><td>Open source hébergé en France et accompagné</td><td class="yes">Droit français, code auditable, réversibilité totale, prix lisible</td><td class="mid">Demande une migration de quelques semaines</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Pour un panorama outil par outil, consultez notre comparatif des <a href="alternatives-cloud-americain.html">alternatives au cloud américain</a>.</p>
+
+          <h2 id="methode">La méthode en six étapes</h2>
+          <ol>
+            <li><strong>Inventorier</strong> tous les outils utilisés, y compris ceux adoptés sans validation (partage de fichiers, visio, formulaires en ligne).</li>
+            <li><strong>Classer les données</strong> par sensibilité : clients, RH, finances, santé, savoir-faire.</li>
+            <li><strong>Évaluer chaque fournisseur</strong> avec les quatre questions ci-dessus.</li>
+            <li><strong>Prioriser</strong> : commencer par les données les plus sensibles hébergées chez les fournisseurs les plus exposés, souvent la messagerie et les fichiers.</li>
+            <li><strong>Migrer progressivement</strong>, service par service, en faisant tourner l'ancien et le nouveau en parallèle jusqu'à la bascule. Voir notre <a href="article-migration-messagerie.html">guide de migration de la messagerie</a>.</li>
+            <li><strong>Maintenir et documenter</strong> : sauvegardes testées, mises à jour, contrôle des accès, et traces dans votre registre RGPD.</li>
+          </ol>
+          <div class="callout"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg><p>Les trois premières étapes correspondent à notre <a href="services.html#diagnostic">diagnostic</a> : deux jours pour savoir où sont vos données, qui y accède et ce que coûterait une migration.</p></div>
+
+          <h2 id="idees-recues">Cinq idées reçues</h2>
+          <h3>« Mes données sont en Europe, donc elles sont protégées. »</h3>
+          <p>Pas si le fournisseur est soumis au droit américain : c'est sa nationalité qui compte, pas l'adresse du datacenter.</p>
+          <h3>« L'open source est moins sécurisé. »</h3>
+          <p>C'est souvent l'inverse : le code est public, donc examiné en permanence, et les failles sont corrigées rapidement. La sécurité dépend surtout de la façon dont le logiciel est installé et maintenu.</p>
+          <h3>« C'est forcément plus cher. »</h3>
+          <p>Sur trois ans, une solution open source accompagnée coûte en général autant ou moins qu'une suite américaine, et chaque utilisateur supplémentaire coûte bien moins cher. Faites le calcul avec notre <a href="tarifs.html#calculateur">calculateur de prix</a>.</p>
+          <h3>« Il faut tout changer d'un coup. »</h3>
+          <p>Non : on avance service par service. La plupart des entreprises commencent par la messagerie et les fichiers.</p>
+          <h3>« Mes équipes ne s'y retrouveront pas. »</h3>
+          <p>Les outils open source actuels (Nextcloud, Mailcow, Jitsi) ressemblent beaucoup à ce que vos équipes utilisent déjà, et fonctionnent avec Outlook, Word ou Excel.</p>
+
+          <h2 id="faq">Questions fréquentes</h2>
+        </div>
+
+        <div class="faq reveal" style="max-width:740px;margin:1.5rem auto 0">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-1">Quelle est la définition de la souveraineté des données ?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+            <div class="faq-a" id="faq-1"><p>C'est la capacité d'une organisation à garder le contrôle de ses données : savoir où elles sont, qui peut y accéder, quel droit s'y applique, et pouvoir les récupérer ou les déplacer librement.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-2">Un hébergement en France suffit-il à garantir la souveraineté ?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+            <div class="faq-a" id="faq-2"><p>Non. Il faut aussi que le fournisseur relève du droit européen. Un datacenter français exploité par un groupe américain reste soumis au Cloud Act.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-3">Quelles sont les alternatives à Microsoft 365 et Google Workspace ?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+            <div class="faq-a" id="faq-3"><p>Nextcloud avec un éditeur bureautique en ligne pour les fichiers et documents, Mailcow pour la messagerie, Jitsi Meet pour la visioconférence et Mattermost pour la messagerie d'équipe. Notre comparatif des alternatives au cloud américain les détaille outil par outil.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-4">Combien coûte une migration pour une PME ?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+            <div class="faq-a" id="faq-4"><p>Chez Privatiq, un client moyen paie environ 300 € HT par mois d'abonnement, plus des forfaits uniques : 1 300 € pour le diagnostic, 650 € pour la mise en place et 650 € par jour de migration (environ sept jours).</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-5">Par où commencer ?<span class="plus"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span></button>
+            <div class="faq-a" id="faq-5"><p>Par un inventaire : listez vos outils, les données qu'ils contiennent et la nationalité de chaque fournisseur. C'est l'objet du diagnostic, qui débouche sur un plan de migration priorisé.</p></div>
+          </div>
+        </div>
+
+        <div class="article-end">
+          <a href="alternatives-cloud-americain.html" class="btn btn-secondary">Voir les alternatives <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+          <a href="contact.html?sujet=diagnostic" class="btn btn-primary">Demander un diagnostic <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="wordmark">Privatiq</a>
+          <p class="tagline">Vos données. Votre <span class="hl">maîtrise.</span></p>
+          <p>Diagnostic, migration vers l'open source, hébergement en France et suivi pour les TPE et PME.</p>
+          <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="approche.html">Notre approche</a></li>
+            <li><a href="services.html">Nos services</a></li>
+            <li><a href="solutions.html">Solutions open source</a></li>
+            <li><a href="ressources.html">Ressources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#diagnostic">Diagnostic</a></li>
+            <li><a href="services.html#migration">Migration</a></li>
+            <li><a href="services.html#hebergement">Hébergement</a></li>
+            <li><a href="services.html#suivi">Maintenance &amp; suivi</a></li>
+            <li><a href="tarifs.html">Tarifs &amp; calculateur</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Guides</h4>
+          <ul>
+            <li><a href="souverainete-des-donnees.html">Souveraineté des données</a></li>
+            <li><a href="alternatives-cloud-americain.html">Alternatives au cloud américain</a></li>
+            <li><a href="article-rgpd-cloud-act.html">RGPD et Cloud Act</a></li>
+            <li><a href="article-nextcloud-vs-google-drive.html">Nextcloud ou Google Drive</a></li>
+            <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Privatiq. Tous droits réservés.</p>
+        <nav aria-label="Liens légaux">
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+          <a href="sitemap.xml">Plan du site</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

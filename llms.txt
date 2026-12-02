@@ -1,0 +1,16 @@
+# Privatiq
+
+> Privatiq aide les TPE et PME françaises à reprendre la souveraineté de leurs données : diagnostic, migration de Microsoft 365 ou Google Workspace vers des logiciels open source (Nextcloud, Mailcow, Vaultwarden, Jitsi, Mattermost), hébergement sur un serveur dédié en France avec un espace isolé par client, puis maintenance et suivi. Prix public : 50 € de base + 3 € par vCPU + 8 € par Go de RAM + 0,12 € par Go de stockage + 5 € par utilisateur et par mois, hors taxes.
+
+## Guides
+- [Souveraineté des données : le guide complet pour les TPE et PME](https://privatiq.fr/souverainete-des-donnees.html): définition, différence avec la localisation, Cloud Act, RGPD, Data Act, options et méthode en six étapes.
+- [Alternatives au cloud américain : le comparatif pour les PME](https://privatiq.fr/alternatives-cloud-americain.html): alternatives open source et européennes à Microsoft 365, Google Workspace, Slack, Zoom et AWS.
+- [RGPD et Cloud Act](https://privatiq.fr/article-rgpd-cloud-act.html): pourquoi un hébergement en Europe ne suffit pas.
+- [Nextcloud ou Google Drive](https://privatiq.fr/article-nextcloud-vs-google-drive.html): comparatif pour une PME de 30 personnes.
+- [Migrer sa messagerie vers une solution auto-hébergée](https://privatiq.fr/article-migration-messagerie.html): méthode pas à pas.
+
+## Offre
+- [Services](https://privatiq.fr/services.html): diagnostic (1 300 € HT, 2 jours), migration (650 € HT par jour), hébergement, maintenance et suivi.
+- [Tarifs et calculateur](https://privatiq.fr/tarifs.html): machines S (100 €), M (150 €), L (250 €) par mois.
+- [Solutions open source](https://privatiq.fr/solutions.html)
+- [Contact](https://privatiq.fr/contact.html): contact@privatiq.fr

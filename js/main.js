@@ -105,12 +105,26 @@
      donc un e-mail pré-rempli dans le logiciel de messagerie du visiteur. */
   var form = document.getElementById('contact-form');
   if (form) {
+    // Longueurs maximales (doublées par les attributs maxlength du HTML)
+    var MAX = { name: 100, company: 120, email: 254, phone: 20, message: 3000 };
+    var len = function (v, min, max) { var n = v.trim().length; return n >= min && n <= max; };
     var rules = {
-      name:    function (v) { return v.trim().length >= 2; },
-      company: function (v) { return v.trim().length >= 1; },
-      email:   function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()); },
-      subject: function (v) { return v !== ''; },
-      message: function (v) { return v.trim().length >= 20; }
+      name:    function (v) { return len(v, 2, MAX.name) && !/[<>{}\\]/.test(v); },
+      company: function (v) { return len(v, 1, MAX.company) && !/[<>{}\\]/.test(v); },
+      email:   function (v) { return len(v, 6, MAX.email) && /^[^\s@<>()[\],;:"]+@[^\s@<>()[\],;:"]+\.[a-z]{2,}$/i.test(v.trim()); },
+      phone:   function (v) { return v.trim() === '' || /^[0-9+().\s-]{6,20}$/.test(v.trim()); },
+      subject: function (v) { return v !== '' && allowedSubjects.indexOf(v) !== -1; },
+      message: function (v) { return len(v, 20, MAX.message); }
+    };
+    var select = form.querySelector('#subject');
+    var allowedSubjects = Array.prototype.map.call(select.options, function (o) { return o.value; })
+      .filter(function (v) { return v !== ''; });
+
+    // Supprime les caractères de contrôle invisibles (sauf retours à la ligne)
+    var clean = function (s, keepNewlines) {
+      s = String(s).replace(keepNewlines ? /[\u0000-\u0009\u000B-\u001F\u007F\u200B-\u200F\u202A-\u202E\u2066-\u2069]/g
+                                         : /[\u0000-\u001F\u007F\u200B-\u200F\u202A-\u202E\u2066-\u2069]/g, '');
+      return s.trim();
     };
     var check = function (id) {
       var el = form.querySelector('#' + id);
@@ -128,19 +142,23 @@
       el.addEventListener('input', function () { if (el.classList.contains('invalid')) check(id); });
     });
 
-    // Pré-sélection du sujet via ?sujet=audit
-    var params = new URLSearchParams(window.location.search);
-    var preset = params.get('sujet');
-    var select = form.querySelector('#subject');
-    if (preset && select && select.querySelector('option[value="' + preset + '"]')) select.value = preset;
+    // Pré-sélection du sujet via ?sujet=diagnostic : seule une valeur de la
+    // liste est acceptée (aucune donnée d'URL n'est injectée dans le DOM).
+    var preset = new URLSearchParams(window.location.search).get('sujet');
+    if (preset && allowedSubjects.indexOf(preset) !== -1) select.value = preset;
 
-    // Estimation transmise par le calculateur de la page Tarifs
-    var estimation = params.get('estimation');
+    // Estimation du calculateur : transmise par sessionStorage (même onglet,
+    // même site), jamais par l'URL, pour qu'un lien externe ne puisse pas
+    // pré-remplir le message.
     var msg = form.querySelector('#message');
-    if (estimation && msg && !msg.value) {
-      msg.value = 'Bonjour,\n\nJe souhaite recevoir un devis sur la base de cette estimation :\n\n' +
-        estimation.slice(0, 1500) + '\n\nNotre contexte : ';
-    }
+    try {
+      var estimation = sessionStorage.getItem('privatiq-estimation');
+      sessionStorage.removeItem('privatiq-estimation');
+      if (estimation && msg && !msg.value && preset === 'devis') {
+        msg.value = 'Bonjour,\n\nJe souhaite recevoir un devis sur la base de cette estimation :\n\n' +
+          clean(estimation, true).slice(0, 1200) + '\n\nNotre contexte : ';
+      }
+    } catch (err) { /* stockage indisponible : on ignore */ }
 
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -150,7 +168,10 @@
       });
       if (firstInvalid) { firstInvalid.focus(); return; }
 
-      var v = function (id) { var el = form.querySelector('#' + id); return el ? el.value.trim() : ''; };
+      var v = function (id) {
+        var el = form.querySelector('#' + id);
+        return el ? clean(el.value, id === 'message').slice(0, MAX[id] || 200) : '';
+      };
       var subjectLabel = select.options[select.selectedIndex].text;
       var body =
         v('message') + '\n\n' +

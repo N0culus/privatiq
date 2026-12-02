@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; media-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Solutions open source — Privatiq</title>
   <meta name="description" content="Nextcloud, Mailcow, Vaultwarden, Jitsi Meet, Mattermost, Gitea, Proxmox VE, OPNsense : les alternatives open source que Privatiq déploie et maintient pour les entreprises." />
   <link rel="canonical" href="https://privatiq.fr/solutions.html" />
@@ -101,7 +103,7 @@
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Applications bureau, iOS et Android</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Des centaines d'extensions disponibles</li>
             </ul>
-            <a href="https://nextcloud.com" target="_blank" rel="noopener" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://nextcloud.com" target="_blank" rel="noopener noreferrer" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
 
           <article class="card solution-card" id="mailcow" data-category="comm">
@@ -114,7 +116,7 @@
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Agendas et contacts (CalDAV / CardDAV)</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Compatible Outlook, Thunderbird, mobiles</li>
             </ul>
-            <a href="https://mailcow.email" target="_blank" rel="noopener" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://mailcow.email" target="_blank" rel="noopener noreferrer" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
 
           <article class="card solution-card" id="vaultwarden" data-category="secu">
@@ -127,7 +129,7 @@
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Coffres partagés par équipe</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Double authentification (TOTP, clés FIDO2)</li>
             </ul>
-            <a href="https://github.com/dani-garcia/vaultwarden" target="_blank" rel="noopener" class="link-arrow">Dépôt officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://github.com/dani-garcia/vaultwarden" target="_blank" rel="noopener noreferrer" class="link-arrow">Dépôt officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
 
           <article class="card solution-card" id="jitsi" data-category="comm">
@@ -140,7 +142,7 @@
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Salles protégées par mot de passe</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Intégrable à Nextcloud et Mattermost</li>
             </ul>
-            <a href="https://jitsi.org/jitsi-meet/" target="_blank" rel="noopener" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://jitsi.org/jitsi-meet/" target="_blank" rel="noopener noreferrer" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
 
           <article class="card solution-card" id="mattermost" data-category="comm">
@@ -153,7 +155,7 @@
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Applications bureau et mobiles</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Webhooks et bots pour vos outils</li>
             </ul>
-            <a href="https://mattermost.com" target="_blank" rel="noopener" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://mattermost.com" target="_blank" rel="noopener noreferrer" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
 
           <article class="card solution-card" id="gitea" data-category="collab">
@@ -166,7 +168,7 @@
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> CI/CD intégrée (Gitea Actions)</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Très faible consommation de ressources</li>
             </ul>
-            <a href="https://about.gitea.com" target="_blank" rel="noopener" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://about.gitea.com" target="_blank" rel="noopener noreferrer" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
 
           <article class="card solution-card" id="proxmox" data-category="infra">
@@ -179,7 +181,7 @@
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Cluster, haute disponibilité, instantanés</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Stockage distribué Ceph intégré</li>
             </ul>
-            <a href="https://www.proxmox.com" target="_blank" rel="noopener" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://www.proxmox.com" target="_blank" rel="noopener noreferrer" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
 
           <article class="card solution-card" id="opnsense" data-category="infra">
@@ -192,7 +194,7 @@
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Détection d'intrusion (Suricata)</li>
               <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg> Mises à jour de sécurité fréquentes</li>
             </ul>
-            <a href="https://opnsense.org" target="_blank" rel="noopener" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
+            <a href="https://opnsense.org" target="_blank" rel="noopener noreferrer" class="link-arrow">Site officiel <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg></a>
           </article>
 
         </div>

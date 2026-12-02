@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; media-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Contact — Privatiq</title>
   <meta name="description" content="Contactez Privatiq pour un diagnostic, un devis ou toute question sur la maîtrise de vos données. Réponse sous 24 h ouvrées." />
   <link rel="canonical" href="https://privatiq.fr/contact.html" />
@@ -70,30 +72,31 @@
               <h2>Envoyez-nous un message</h2>
               <p>Remplissez le formulaire : votre logiciel de messagerie s'ouvrira avec un e-mail prêt à envoyer.</p>
 
-              <form id="contact-form" novalidate>
+              <form id="contact-form" action="#" method="get" novalidate autocomplete="on">
                 <div class="form-grid">
                   <div class="field">
                     <label for="name">Nom complet</label>
-                    <input type="text" id="name" name="name" placeholder="Camille Martin" autocomplete="name" required aria-describedby="name-error" />
-                    <span class="field-error" id="name-error">Indiquez votre nom (2 caractères minimum).</span>
+                    <input type="text" id="name" maxlength="100" placeholder="Camille Martin" autocomplete="name" required aria-describedby="name-error" />
+                    <span class="field-error" id="name-error">Indiquez votre nom (2 à 100 caractères, sans &lt; &gt; { }).</span>
                   </div>
                   <div class="field">
                     <label for="company">Organisation</label>
-                    <input type="text" id="company" name="company" placeholder="Cabinet Martin &amp; Associés" autocomplete="organization" required aria-describedby="company-error" />
+                    <input type="text" id="company" maxlength="120" placeholder="Cabinet Martin &amp; Associés" autocomplete="organization" required aria-describedby="company-error" />
                     <span class="field-error" id="company-error">Indiquez le nom de votre organisation.</span>
                   </div>
                   <div class="field">
                     <label for="email">Adresse e-mail</label>
-                    <input type="email" id="email" name="email" placeholder="camille@cabinet-martin.fr" autocomplete="email" required aria-describedby="email-error" />
+                    <input type="email" id="email" maxlength="254" placeholder="camille@cabinet-martin.fr" autocomplete="email" required aria-describedby="email-error" />
                     <span class="field-error" id="email-error">Indiquez une adresse e-mail valide.</span>
                   </div>
                   <div class="field">
                     <label for="phone">Téléphone <span class="opt">(facultatif)</span></label>
-                    <input type="tel" id="phone" name="phone" placeholder="06 12 34 56 78" autocomplete="tel" />
+                    <input type="tel" id="phone" maxlength="20" inputmode="tel" placeholder="06 12 34 56 78" aria-describedby="phone-error" autocomplete="tel" />
+                    <span class="field-error" id="phone-error">Numéro invalide (chiffres, espaces, +, - uniquement).</span>
                   </div>
                   <div class="field full">
                     <label for="subject">Objet de votre demande</label>
-                    <select id="subject" name="subject" required aria-describedby="subject-error">
+                    <select id="subject" required aria-describedby="subject-error">
                       <option value="">Choisissez un objet…</option>
                       <option value="diagnostic">Diagnostic (2 jours)</option>
                       <option value="migration">Migration vers l'open source</option>
@@ -108,8 +111,8 @@
                   </div>
                   <div class="field full">
                     <label for="message">Votre message</label>
-                    <textarea id="message" name="message" placeholder="Décrivez votre contexte : taille de l'équipe, outils actuels, échéances… Plus vous êtes précis, plus notre réponse sera utile." required aria-describedby="message-error"></textarea>
-                    <span class="field-error" id="message-error">Votre message doit contenir au moins 20 caractères.</span>
+                    <textarea id="message" maxlength="3000" placeholder="Décrivez votre contexte : taille de l'équipe, outils actuels, échéances… Plus vous êtes précis, plus notre réponse sera utile." required aria-describedby="message-error"></textarea>
+                    <span class="field-error" id="message-error">Votre message doit contenir entre 20 et 3 000 caractères.</span>
                   </div>
                 </div>
 

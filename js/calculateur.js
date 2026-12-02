@@ -14,7 +14,29 @@
   var eur = function (n) {
     return n.toLocaleString('fr-FR', { minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }) + ' €';
   };
-  var num = function (v) { return Math.max(0, parseFloat(String(v).replace(',', '.')) || 0); };
+  // Bornes : toute saisie est ramenée dans ces limites (pas de négatif,
+  // d'infini ou de valeur absurde).
+  var LIMITS = {
+    vcpu:  { min: 1,  max: 64,    step: 1 },
+    ram:   { min: 1,  max: 512,   step: 1 },
+    stock: { min: 10, max: 20000, step: 1 },
+    users: { min: 0,  max: 1000,  step: 1 },
+    days:  { min: 0,  max: 120,   step: 0.5 }
+  };
+  var MAX_VMS = 10;
+  var num = function (v, key) {
+    var l = LIMITS[key];
+    var n = parseFloat(String(v).replace(',', '.'));
+    if (!isFinite(n)) n = l.min;
+    n = Math.round(n / l.step) * l.step;
+    return Math.min(l.max, Math.max(l.min, n));
+  };
+  var field = function (k, i, label, value, unit) {
+    var l = LIMITS[k];
+    return '<div><label for="' + k + i + '">' + label + '</label><input id="' + k + i + '" type="number" min="' + l.min +
+      '" max="' + l.max + '" step="' + (k === 'stock' ? 10 : l.step) + '" data-k="' + k + '" value="' + Number(value) +
+      '" inputmode="numeric"><div class="unit">' + unit + '</div></div>';
+  };
   var vmPrice = function (v) { return P.base + P.vcpu * v.vcpu + P.ram * v.ram + P.stock * v.stock; };
   var sizeOf = function (v) {
     for (var k in SIZES) {
@@ -44,20 +66,24 @@
           (vms.length > 1 ? '<button type="button" class="chip-btn remove">Retirer</button>' : '') +
         '</div>' +
         '<div class="calc-fields">' +
-          '<div><label for="vcpu' + i + '">vCPU</label><input id="vcpu' + i + '" type="number" min="1" step="1" data-k="vcpu" value="' + v.vcpu + '" inputmode="numeric"><div class="unit">3 € chacun</div></div>' +
-          '<div><label for="ram' + i + '">RAM (Go)</label><input id="ram' + i + '" type="number" min="1" step="1" data-k="ram" value="' + v.ram + '" inputmode="numeric"><div class="unit">8 € le Go</div></div>' +
-          '<div><label for="stock' + i + '">Stockage (Go)</label><input id="stock' + i + '" type="number" min="10" step="10" data-k="stock" value="' + v.stock + '" inputmode="numeric"><div class="unit">0,12 € le Go, sauvegardes incluses</div></div>' +
+          field('vcpu', i, 'vCPU', v.vcpu, '3 € chacun, 64 max.') +
+          field('ram', i, 'RAM (Go)', v.ram, '8 € le Go, 512 max.') +
+          field('stock', i, 'Stockage (Go)', v.stock, '0,12 € le Go, sauvegardes incluses') +
         '</div>' +
         '<p class="vm-price">Cette machine : <b data-price>' + eur(vmPrice(v)) + '</b> par mois</p>';
 
       el.querySelectorAll('input[data-k]').forEach(function (inp) {
         inp.addEventListener('input', function () {
-          v[inp.getAttribute('data-k')] = num(inp.value);
+          var k = inp.getAttribute('data-k');
+          v[k] = num(inp.value, k);
           el.querySelector('[data-price]').textContent = eur(vmPrice(v));
           var s = sizeOf(v);
           el.querySelectorAll('[data-s]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-s') === s)); });
           update();
         });
+      });
+      el.querySelectorAll('input[data-k]').forEach(function (inp) {
+        inp.addEventListener('blur', function () { inp.value = v[inp.getAttribute('data-k')]; });
       });
       el.querySelectorAll('[data-s]').forEach(function (b) {
         b.addEventListener('click', function () {
@@ -67,14 +93,14 @@
         });
       });
       var rm = el.querySelector('.remove');
-      if (rm) rm.addEventListener('click', function () { vms.splice(i, 1); renderVms(); update(); });
+      if (rm) rm.addEventListener('click', function () { vms.splice(i, 1); $('addVm').disabled = false; renderVms(); update(); });
       root.appendChild(el);
     });
   }
 
   function update() {
-    var users = num($('users').value);
-    var days = num($('days').value);
+    var users = num($('users').value, 'users');
+    var days = num($('days').value, 'days');
     var monthly = 0;
     var html = '';
     var lines = [];
@@ -110,17 +136,31 @@
       'Abonnement : ' + eur(monthly) + ' HT/mois\n' +
       'Forfaits : ' + eur(once) + ' HT (dont ' + days.toLocaleString('fr-FR') + ' jours de migration)\n' +
       'Première année : ' + eur(monthly * 12 + once) + ' HT';
-    $('quote').href = 'contact.html?sujet=devis&estimation=' + encodeURIComponent(summary);
+
   }
 
   function init() {
     vms = [{ vcpu: 2, ram: 4, stock: 100 }, { vcpu: 4, ram: 8, stock: 200 }];
     $('users').value = 10; $('days').value = 7;
     $('diag').checked = true; $('setup').checked = true;
+    $('addVm').disabled = false;
     renderVms(); update();
   }
 
-  $('addVm').addEventListener('click', function () { vms.push({ vcpu: 2, ram: 4, stock: 100 }); renderVms(); update(); });
+  $('addVm').addEventListener('click', function () {
+    if (vms.length >= MAX_VMS) return;
+    vms.push({ vcpu: 2, ram: 4, stock: 100 });
+    renderVms(); update();
+    $('addVm').disabled = vms.length >= MAX_VMS;
+  });
+  // L'estimation est confiée au navigateur (sessionStorage) le temps
+  // d'ouvrir la page Contact, au lieu d'être placée dans l'URL.
+  $('quote').addEventListener('click', function () {
+    try { sessionStorage.setItem('privatiq-estimation', summary); } catch (err) { /* ignoré */ }
+  });
+  ['users', 'days'].forEach(function (id) {
+    $(id).addEventListener('blur', function () { $(id).value = num($(id).value, id); });
+  });
   ['users', 'days', 'diag', 'setup'].forEach(function (id) {
     $(id).addEventListener('input', update);
     $(id).addEventListener('change', update);

@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; frame-src 'none'; media-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>Tarifs et calculateur — Privatiq</title>
   <meta name="description" content="Tarifs Privatiq : 50 € de base + 3 € par vCPU + 8 € par Go de RAM + 0,12 € par Go de stockage + 5 € par utilisateur. Calculez votre abonnement en ligne, ligne par ligne." />
   <link rel="canonical" href="https://privatiq.fr/tarifs.html" />
@@ -111,12 +113,12 @@
             <div class="calc-fields two">
               <div>
                 <label for="users">Nombre d'utilisateurs</label>
-                <input id="users" type="number" min="0" step="1" value="10" inputmode="numeric" />
-                <div class="unit">5 € par utilisateur et par mois</div>
+                <input id="users" type="number" min="0" max="1000" step="1" value="10" inputmode="numeric" />
+                <div class="unit">5 € par utilisateur et par mois, 1 000 max.</div>
               </div>
               <div>
                 <label for="days">Jours de migration estimés</label>
-                <input id="days" type="number" min="0" step="0.5" value="7" inputmode="decimal" />
+                <input id="days" type="number" min="0" max="120" step="0.5" value="7" inputmode="decimal" />
                 <div class="unit">650 € par jour, ajusté après le diagnostic</div>
               </div>
             </div>

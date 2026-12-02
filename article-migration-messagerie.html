@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Migrer sa messagerie d'entreprise vers une solution auto-hébergée — Privatiq</title>
+  <meta name="description" content="Guide pas à pas pour quitter Microsoft 365 ou Google Workspace et passer à Mailcow : inventaire, DNS, SPF, DKIM, DMARC, synchronisation des boîtes et bascule sans perte." />
+  <link rel="canonical" href="https://privatiq.fr/article-migration-messagerie.html" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Privatiq" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:title" content="Migrer sa messagerie d'entreprise vers une solution auto-hébergée — Privatiq" />
+  <meta property="og:description" content="Guide pas à pas pour quitter Microsoft 365 ou Google Workspace et passer à Mailcow : inventaire, DNS, SPF, DKIM, DMARC, synchronisation des boîtes et bascule sans perte." />
+  <meta property="og:url" content="https://privatiq.fr/article-migration-messagerie.html" />
+  <meta property="og:image" content="https://privatiq.fr/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Privatiq, retour à l'accueil">
+        <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+        Privatiq
+      </a>
+      <nav class="nav-links" aria-label="Navigation principale">
+        <a href="approche.html">Approche</a>
+        <a href="services.html">Services</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="ressources.html" aria-current="page">Ressources</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary btn-sm nav-cta">Audit gratuit</a>
+      <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav-mobile">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Navigation mobile">
+        <a href="approche.html">Approche</a>
+        <a href="services.html">Services</a>
+        <a href="solutions.html">Solutions</a>
+        <a href="ressources.html" aria-current="page">Ressources</a>
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="btn btn-primary">Demander un audit gratuit</a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero article-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / <a href="ressources.html">Ressources</a> / <span>Guide pratique</span></nav>
+        <h1>Migrer sa messagerie d'entreprise vers une solution auto-hébergée</h1>
+        <div class="meta"><time datetime="2026-11-17">17 novembre 2026</time><span class="dot"></span><span>12 min de lecture</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <article class="container">
+        <div class="prose">
+          <p class="lead-p">La messagerie est souvent le premier service que nos clients rapatrient : c'est le plus sensible, et le plus visible. Bien préparée, la migration passe pourtant presque inaperçue pour les utilisateurs. Voici la méthode que nous appliquons, étape par étape, avec Mailcow.</p>
+
+          <h2>1. Faire l'inventaire</h2>
+          <p>Avant de toucher au moindre serveur, il faut savoir précisément ce que l'on migre :</p>
+          <ul>
+            <li>les <strong>boîtes nominatives</strong> et leur volume ;</li>
+            <li>les <strong>boîtes partagées</strong> (contact@, compta@…) et qui y accède ;</li>
+            <li>les <strong>alias</strong>, listes de distribution et redirections ;</li>
+            <li>les <strong>clients utilisés</strong> : Outlook, Thunderbird, applications mobiles, webmail ;</li>
+            <li>les <strong>envois automatiques</strong> : imprimantes, logiciels métier, site web, outils d'e-mailing.</li>
+          </ul>
+          <div class="callout warn"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg><p>Les envois automatiques sont les grands oubliés des migrations. Un logiciel de facturation qui envoie ses mails via l'ancien serveur cessera de fonctionner le jour de la résiliation.</p></div>
+
+          <h2>2. Préparer le DNS</h2>
+          <p>Quelques jours avant la bascule, abaissez la durée de vie (TTL) de vos enregistrements MX à 300 secondes. Le jour J, le changement se propagera ainsi en quelques minutes au lieu de plusieurs heures.</p>
+
+          <h2>3. Installer le serveur</h2>
+          <p>Mailcow s'installe à l'aide de conteneurs Docker sur un serveur Linux. Trois points sont essentiels pour que vos mails ne finissent pas en indésirables :</p>
+          <ul>
+            <li>une <strong>adresse IP fixe</strong> dont le reverse DNS (PTR) correspond au nom du serveur ;</li>
+            <li>une IP absente des <strong>listes noires</strong> (à vérifier avant toute mise en service) ;</li>
+            <li>le <strong>port 25 sortant</strong> ouvert chez l'hébergeur.</li>
+          </ul>
+
+          <h2>4. Configurer l'authentification des mails</h2>
+          <p>Trois enregistrements DNS prouvent aux autres serveurs que vos mails sont légitimes. Exemple pour le domaine <code>exemple.fr</code> :</p>
+<pre><code>; Serveur de réception
+exemple.fr.                  MX   10 mail.exemple.fr.
+
+; SPF : seuls les serveurs MX peuvent envoyer pour ce domaine
+exemple.fr.                  TXT  "v=spf1 mx -all"
+
+; DKIM : clé publique générée dans l'interface Mailcow
+dkim._domainkey.exemple.fr.  TXT  "v=DKIM1; k=rsa; p=MIIBIjANBgkq..."
+
+; DMARC : d'abord en observation, puis durci progressivement
+_dmarc.exemple.fr.           TXT  "v=DMARC1; p=none; rua=mailto:dmarc@exemple.fr"
+
+; Configuration automatique des clients
+autodiscover.exemple.fr.     CNAME mail.exemple.fr.
+autoconfig.exemple.fr.       CNAME mail.exemple.fr.</code></pre>
+          <p>Commencez avec une politique DMARC <code>p=none</code> pour observer les rapports pendant quelques semaines, puis passez à <code>quarantine</code> et enfin <code>reject</code> une fois certain que tous vos envois légitimes sont authentifiés.</p>
+
+          <h2>5. Synchroniser les boîtes en parallèle</h2>
+          <p>Créez les comptes et alias dans Mailcow, puis utilisez ses <strong>tâches de synchronisation</strong> (basées sur l'outil imapsync) pour copier le contenu des anciennes boîtes. La synchronisation tourne en continu : les utilisateurs continuent de travailler sur l'ancien système pendant ce temps.</p>
+          <div class="callout"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg><p>Exchange Online n'accepte plus l'authentification IMAP par simple mot de passe. Pour Microsoft 365, il faut prévoir un accès OAuth2 ou un export des boîtes. Ce point se prépare dès l'audit.</p></div>
+
+          <h2>6. Basculer</h2>
+          <p>Le jour J, généralement un vendredi soir :</p>
+          <ol>
+            <li>modifiez l'enregistrement MX pour pointer vers le nouveau serveur ;</li>
+            <li>laissez la synchronisation tourner quelques heures pour récupérer les derniers messages arrivés sur l'ancien système ;</li>
+            <li>lancez une dernière synchronisation différentielle ;</li>
+            <li>vérifiez l'envoi et la réception depuis et vers plusieurs fournisseurs externes.</li>
+          </ol>
+
+          <h2>7. Accompagner les utilisateurs</h2>
+          <p>Grâce à l'autoconfiguration, Outlook et Thunderbird retrouvent généralement leurs paramètres seuls. Sur mobile, il suffit le plus souvent de supprimer puis de recréer le compte. Une fiche d'une page avec captures d'écran et une permanence le lundi matin suffisent dans la grande majorité des cas.</p>
+
+          <h2>8. Après la migration</h2>
+          <ul>
+            <li>surveillez les rapports DMARC et la délivrabilité pendant un mois ;</li>
+            <li>conservez l'ancien environnement en lecture seule pendant 30 jours, par sécurité ;</li>
+            <li>mettez en place et <strong>testez</strong> les sauvegardes ;</li>
+            <li>résiliez enfin les anciens abonnements.</li>
+          </ul>
+
+          <h2>Combien de temps faut-il prévoir ?</h2>
+          <p>Pour une PME de 10 à 50 boîtes, comptez en moyenne deux à quatre semaines entre l'inventaire et la résiliation de l'ancien service. La bascule elle-même ne prend qu'une soirée. L'essentiel du travail se fait en amont, sans impact pour les utilisateurs.</p>
+        </div>
+
+        <div class="article-end">
+          <a href="ressources.html" class="btn btn-secondary"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg> Toutes les ressources</a>
+          <a href="contact.html?sujet=migration" class="btn btn-primary">Planifier ma migration <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="logo-mark"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            Privatiq
+          </a>
+          <p>Nous aidons les entreprises à reprendre le contrôle de leurs données avec des solutions open source auto-hébergées en France.</p>
+          <div class="privacy-note"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2L4 6v6c0 5.25 3.5 10.15 8 11.5C16.5 22.15 20 17.25 20 12V6l-8-4z"/><path d="M9 12l2 2 4-4"/></svg> Aucun cookie, aucun traceur sur ce site.</div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="approche.html">Notre approche</a></li>
+            <li><a href="services.html">Nos services</a></li>
+            <li><a href="solutions.html">Solutions open source</a></li>
+            <li><a href="ressources.html">Ressources</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="services.html#audit">Audit &amp; conseil</a></li>
+            <li><a href="services.html#migration">Migration &amp; déploiement</a></li>
+            <li><a href="services.html#formation">Formation</a></li>
+            <li><a href="services.html#support">Support &amp; maintenance</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:contact@privatiq.fr">contact@privatiq.fr</a></li>
+            <li><a href="contact.html?sujet=audit">Demander un audit</a></li>
+            <li><a href="ressources.html#memoire">Mémoire de recherche</a></li>
+            <li><a href="contact.html#faq">Questions fréquentes</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Privatiq. Tous droits réservés.</p>
+        <nav aria-label="Liens légaux">
+          <a href="mentions-legales.html">Mentions légales</a>
+          <a href="mentions-legales.html#confidentialite">Confidentialité</a>
+          <a href="sitemap.xml">Plan du site</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

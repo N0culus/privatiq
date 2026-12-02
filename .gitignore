@@ -1,0 +1,7 @@
+# Version d'origine conservée en local, non publiée
+site privatiq/
+.DS_Store
+*.swp
+
+# Fichiers personnels présents dans le dossier : ne pas publier
+weber_william_*
